@@ -1,0 +1,55 @@
+Error: Invariant ExactlyOnce is violated.
+Error: The behavior up to this point is:
+State 1: <Initial predicate>
+r = [ disk |-> "prepared",
+  pc |-> "open",
+  entry |-> "none",
+  record |-> FALSE,
+  applied |-> 0,
+  need |-> FALSE,
+  failed |-> FALSE,
+  exposed |-> FALSE ]
+
+State 2: <Schedule line 11, col 3 to line 12, col 35 of module Replay>
+r = [ disk |-> "prepared",
+  pc |-> "index",
+  entry |-> "none",
+  record |-> FALSE,
+  applied |-> 0,
+  need |-> FALSE,
+  failed |-> FALSE,
+  exposed |-> FALSE ]
+
+State 3: <Load line 14, col 3 to line 22, col 39 of module Replay>
+r = [ disk |-> "prepared",
+  pc |-> "ready",
+  entry |-> "P",
+  record |-> TRUE,
+  applied |-> 0,
+  need |-> TRUE,
+  failed |-> FALSE,
+  exposed |-> FALSE ]
+
+State 4: <Fail line 27, col 3 to line 28, col 67 of module Replay>
+r = [ disk |-> "prepared",
+  pc |-> "ready",
+  entry |-> "P",
+  record |-> TRUE,
+  applied |-> 0,
+  need |-> FALSE,
+  failed |-> TRUE,
+  exposed |-> FALSE ]
+
+State 5: <Commit line 30, col 3 to line 32, col 59 of module Replay>
+r = [ disk |-> "prepared",
+  pc |-> "done",
+  entry |-> "P",
+  record |-> TRUE,
+  applied |-> 0,
+  need |-> FALSE,
+  failed |-> TRUE,
+  exposed |-> FALSE ]
+
+22 states generated, 22 distinct states found, 0 states left on queue.
+The depth of the complete state graph search is 5.
+Finished in 00s

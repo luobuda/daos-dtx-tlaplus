@@ -1,0 +1,84 @@
+TLC2 Version 2026.12.16.022133 (rev: 7c00e6c)
+Parsing file <REPO>/Multi.tla
+Parsing file <TMP>/run/Naturals.tla (jar:file:<TLA2TOOLS_JAR>!/tla2sany/StandardModules/Naturals.tla)
+Parsing file <TMP>/run/Sequences.tla (jar:file:<TLA2TOOLS_JAR>!/tla2sany/StandardModules/Sequences.tla)
+Parsing file <TMP>/run/FiniteSets.tla (jar:file:<TLA2TOOLS_JAR>!/tla2sany/StandardModules/FiniteSets.tla)
+Semantic processing of module Naturals
+Semantic processing of module Sequences
+Semantic processing of module FiniteSets
+Semantic processing of module Multi
+Linting of module Multi
+Starting...
+Computing initial states...
+Computed 2 initial states...
+Computed 4 initial states...
+Computed 8 initial states...
+Finished computing initial states: 16 distinct states generated.
+Error: Invariant Serializable is violated.
+Error: The behavior up to this point is:
+State 1: <Initial predicate>
+s = [ pc |-> <<"new", "new">>,
+  rd |-> <<1, 1>>,
+  wr |-> <<1, 1>>,
+  saw |-> <<0, 0>>,
+  q |-> <<>>,
+  pos |-> <<0, 0>>,
+  neg |-> <<0, 0>> ]
+
+State 2: <Read(1) line 30, col 2 to line 34, col 83 of module Multi>
+s = [ pc |-> <<"read", "new">>,
+  rd |-> <<1, 1>>,
+  wr |-> <<1, 1>>,
+  saw |-> <<0, 0>>,
+  q |-> <<1>>,
+  pos |-> <<1, 0>>,
+  neg |-> <<0, 0>> ]
+
+State 3: <Prepare(1) line 36, col 2 to line 40, col 86 of module Multi>
+s = [ pc |-> <<"P", "new">>,
+  rd |-> <<1, 1>>,
+  wr |-> <<1, 1>>,
+  saw |-> <<0, 0>>,
+  q |-> <<1>>,
+  pos |-> <<1, 0>>,
+  neg |-> <<0, 0>> ]
+
+State 4: <Read(2) line 30, col 2 to line 34, col 83 of module Multi>
+s = [ pc |-> <<"P", "read">>,
+  rd |-> <<1, 1>>,
+  wr |-> <<1, 1>>,
+  saw |-> <<0, 0>>,
+  q |-> <<1>>,
+  pos |-> <<2, 0>>,
+  neg |-> <<0, 0>> ]
+
+State 5: <Finish(1) line 42, col 2 to line 43, col 66 of module Multi>
+s = [ pc |-> <<"C", "read">>,
+  rd |-> <<1, 1>>,
+  wr |-> <<1, 1>>,
+  saw |-> <<0, 0>>,
+  q |-> <<1>>,
+  pos |-> <<2, 0>>,
+  neg |-> <<0, 0>> ]
+
+State 6: <Prepare(2) line 36, col 2 to line 40, col 86 of module Multi>
+s = [ pc |-> <<"C", "P">>,
+  rd |-> <<1, 1>>,
+  wr |-> <<1, 1>>,
+  saw |-> <<0, 0>>,
+  q |-> <<1>>,
+  pos |-> <<2, 0>>,
+  neg |-> <<0, 0>> ]
+
+State 7: <Finish(2) line 42, col 2 to line 43, col 66 of module Multi>
+s = [ pc |-> <<"C", "C">>,
+  rd |-> <<1, 1>>,
+  wr |-> <<1, 1>>,
+  saw |-> <<0, 0>>,
+  q |-> <<1>>,
+  pos |-> <<2, 0>>,
+  neg |-> <<0, 0>> ]
+
+1022 states generated, 593 distinct states found, 133 states left on queue.
+The depth of the complete state graph search is 7.
+Finished in 00s

@@ -1,0 +1,397 @@
+TLC2 Version 2026.12.16.022133 (rev: 7c00e6c)
+Semantic processing of module Naturals
+Semantic processing of module Sequences
+Semantic processing of module CpdCycle
+Linting of module CpdCycle
+Starting...
+Computing initial states...
+Finished computing initial states: 1 distinct state generated.
+Error: Invariant NoPeerVeto is violated.
+Error: The behavior up to this point is:
+State 1: <Initial predicate>
+s = [ pc |-> <<"read", "read">>,
+  high |-> 4,
+  pos |-> <<4, 4, 4, 4>>,
+  neg |-> <<4, 4, 4, 4>>,
+  seen |-> <<2, 2>>,
+  data |-> <<0, 0, 0, 0>>,
+  order |-> <<>>,
+  left |-> 1..4,
+  phase |-> "seed",
+  n |-> 0,
+  peerPos |-> <<4, 4, 4, 4>>,
+  peerNeg |-> <<4, 4, 4, 4>>,
+  peerLeft |-> 1..4,
+  peerVote |-> <<"pending", "pending">> ]
+
+State 2: <Seed line 20, col 2 to line 21, col 79 of module CpdCycle>
+s = [ pc |-> <<"read", "read">>,
+  high |-> 3,
+  pos |-> <<4, 4, 4, 4>>,
+  neg |-> <<4, 4, 4, 4>>,
+  seen |-> <<2, 2>>,
+  data |-> <<0, 0, 0, 0>>,
+  order |-> <<>>,
+  left |-> 1..4,
+  phase |-> "reads",
+  n |-> 0,
+  peerPos |-> <<4, 4, 4, 4>>,
+  peerNeg |-> <<4, 4, 4, 4>>,
+  peerLeft |-> 1..4,
+  peerVote |-> <<"pending", "pending">> ]
+
+State 3: <Read(2) line 23, col 2 to line 24, col 67 of module CpdCycle>
+s = [ pc |-> <<"read", "P1">>,
+  high |-> 3,
+  pos |-> <<4, 4, 4, 4>>,
+  neg |-> <<4, 4, 4, 4>>,
+  seen |-> <<2, 0>>,
+  data |-> <<0, 0, 0, 0>>,
+  order |-> <<>>,
+  left |-> 1..4,
+  phase |-> "reads",
+  n |-> 0,
+  peerPos |-> <<4, 4, 4, 4>>,
+  peerNeg |-> <<4, 4, 4, 4>>,
+  peerLeft |-> 1..4,
+  peerVote |-> <<"pending", "pending">> ]
+
+State 4: <Spread(2) line 29, col 2 to line 33, col 64 of module CpdCycle>
+s = [ pc |-> <<"read", "P3">>,
+  high |-> 3,
+  pos |-> <<2, 4, 4, 2>>,
+  neg |-> <<4, 4, 4, 4>>,
+  seen |-> <<2, 0>>,
+  data |-> <<0, 0, 0, 0>>,
+  order |-> <<>>,
+  left |-> 1..4,
+  phase |-> "reads",
+  n |-> 0,
+  peerPos |-> <<4, 4, 4, 4>>,
+  peerNeg |-> <<4, 4, 4, 4>>,
+  peerLeft |-> 1..4,
+  peerVote |-> <<"pending", "pending">> ]
+
+State 5: <Read(1) line 23, col 2 to line 24, col 67 of module CpdCycle>
+s = [ pc |-> <<"P1", "P3">>,
+  high |-> 3,
+  pos |-> <<2, 4, 4, 2>>,
+  neg |-> <<4, 4, 4, 4>>,
+  seen |-> <<0, 0>>,
+  data |-> <<0, 0, 0, 0>>,
+  order |-> <<>>,
+  left |-> 1..4,
+  phase |-> "reads",
+  n |-> 0,
+  peerPos |-> <<4, 4, 4, 4>>,
+  peerNeg |-> <<4, 4, 4, 4>>,
+  peerLeft |-> 1..4,
+  peerVote |-> <<"pending", "pending">> ]
+
+State 6: <Spread(1) line 29, col 2 to line 33, col 64 of module CpdCycle>
+s = [ pc |-> <<"P3", "P3">>,
+  high |-> 3,
+  pos |-> <<2, 1, 1, 2>>,
+  neg |-> <<4, 4, 4, 4>>,
+  seen |-> <<0, 0>>,
+  data |-> <<0, 0, 0, 0>>,
+  order |-> <<>>,
+  left |-> 1..4,
+  phase |-> "reads",
+  n |-> 0,
+  peerPos |-> <<4, 4, 4, 4>>,
+  peerNeg |-> <<4, 4, 4, 4>>,
+  peerLeft |-> 1..4,
+  peerVote |-> <<"pending", "pending">> ]
+
+State 7: <Touch line 36, col 2 to line 39, col 74 of module CpdCycle>
+s = [ pc |-> <<"P3", "P3">>,
+  high |-> 3,
+  pos |-> <<2, 1, 1, 2>>,
+  neg |-> <<4, 4, 4, 4>>,
+  seen |-> <<0, 0>>,
+  data |-> <<0, 0, 0, 0>>,
+  order |-> <<1>>,
+  left |-> {2, 3, 4},
+  phase |-> "touch",
+  n |-> 0,
+  peerPos |-> <<4, 4, 4, 4>>,
+  peerNeg |-> <<4, 4, 4, 4>>,
+  peerLeft |-> 1..4,
+  peerVote |-> <<"pending", "pending">> ]
+
+State 8: <Touch line 36, col 2 to line 39, col 74 of module CpdCycle>
+s = [ pc |-> <<"P3", "P3">>,
+  high |-> 3,
+  pos |-> <<2, 1, 1, 2>>,
+  neg |-> <<4, 4, 4, 4>>,
+  seen |-> <<0, 0>>,
+  data |-> <<0, 0, 0, 0>>,
+  order |-> <<1, 2>>,
+  left |-> {3, 4},
+  phase |-> "touch",
+  n |-> 0,
+  peerPos |-> <<4, 4, 4, 4>>,
+  peerNeg |-> <<4, 4, 4, 4>>,
+  peerLeft |-> 1..4,
+  peerVote |-> <<"pending", "pending">> ]
+
+State 9: <Touch line 36, col 2 to line 39, col 74 of module CpdCycle>
+s = [ pc |-> <<"P3", "P3">>,
+  high |-> 3,
+  pos |-> <<2, 1, 1, 2>>,
+  neg |-> <<4, 4, 4, 4>>,
+  seen |-> <<0, 0>>,
+  data |-> <<0, 0, 0, 0>>,
+  order |-> <<1, 2, 3>>,
+  left |-> {4},
+  phase |-> "touch",
+  n |-> 0,
+  peerPos |-> <<4, 4, 4, 4>>,
+  peerNeg |-> <<4, 4, 4, 4>>,
+  peerLeft |-> 1..4,
+  peerVote |-> <<"pending", "pending">> ]
+
+State 10: <Touch line 36, col 2 to line 39, col 74 of module CpdCycle>
+s = [ pc |-> <<"P3", "P3">>,
+  high |-> 3,
+  pos |-> <<2, 1, 1, 2>>,
+  neg |-> <<4, 4, 4, 4>>,
+  seen |-> <<0, 0>>,
+  data |-> <<0, 0, 0, 0>>,
+  order |-> <<1, 2, 3, 4>>,
+  left |-> {},
+  phase |-> "pressure",
+  n |-> 0,
+  peerPos |-> <<4, 4, 4, 4>>,
+  peerNeg |-> <<4, 4, 4, 4>>,
+  peerLeft |-> 1..4,
+  peerVote |-> <<"pending", "pending">> ]
+
+State 11: <Evict line 41, col 2 to line 43, col 84 of module CpdCycle>
+s = [ pc |-> <<"P3", "P3">>,
+  high |-> 3,
+  pos |-> <<4, 1, 1, 2>>,
+  neg |-> <<2, 4, 4, 4>>,
+  seen |-> <<0, 0>>,
+  data |-> <<0, 0, 0, 0>>,
+  order |-> <<1, 2, 3, 4>>,
+  left |-> {},
+  phase |-> "pressure",
+  n |-> 1,
+  peerPos |-> <<4, 4, 4, 4>>,
+  peerNeg |-> <<4, 4, 4, 4>>,
+  peerLeft |-> 1..4,
+  peerVote |-> <<"pending", "pending">> ]
+
+State 12: <Evict line 41, col 2 to line 43, col 84 of module CpdCycle>
+s = [ pc |-> <<"P3", "P3">>,
+  high |-> 3,
+  pos |-> <<4, 4, 1, 2>>,
+  neg |-> <<2, 4, 4, 4>>,
+  seen |-> <<0, 0>>,
+  data |-> <<0, 0, 0, 0>>,
+  order |-> <<1, 2, 3, 4>>,
+  left |-> {},
+  phase |-> "pressure",
+  n |-> 2,
+  peerPos |-> <<4, 4, 4, 4>>,
+  peerNeg |-> <<4, 4, 4, 4>>,
+  peerLeft |-> 1..4,
+  peerVote |-> <<"pending", "pending">> ]
+
+State 13: <Evict line 41, col 2 to line 43, col 84 of module CpdCycle>
+s = [ pc |-> <<"P3", "P3">>,
+  high |-> 3,
+  pos |-> <<4, 4, 4, 2>>,
+  neg |-> <<2, 1, 4, 4>>,
+  seen |-> <<0, 0>>,
+  data |-> <<0, 0, 0, 0>>,
+  order |-> <<1, 2, 3, 4>>,
+  left |-> {},
+  phase |-> "pressure",
+  n |-> 3,
+  peerPos |-> <<4, 4, 4, 4>>,
+  peerNeg |-> <<4, 4, 4, 4>>,
+  peerLeft |-> 1..4,
+  peerVote |-> <<"pending", "pending">> ]
+
+State 14: <Evict line 41, col 2 to line 43, col 84 of module CpdCycle>
+s = [ pc |-> <<"P3", "P3">>,
+  high |-> 3,
+  pos |-> <<4, 4, 4, 4>>,
+  neg |-> <<2, 1, 4, 4>>,
+  seen |-> <<0, 0>>,
+  data |-> <<0, 0, 0, 0>>,
+  order |-> <<1, 2, 3, 4>>,
+  left |-> {},
+  phase |-> "pressure",
+  n |-> 4,
+  peerPos |-> <<4, 4, 4, 4>>,
+  peerNeg |-> <<4, 4, 4, 4>>,
+  peerLeft |-> 1..4,
+  peerVote |-> <<"pending", "pending">> ]
+
+State 15: <Resume line 45, col 2 to line 48, col 63 of module CpdCycle>
+s = [ pc |-> <<"P3", "P3">>,
+  high |-> 3,
+  pos |-> <<4, 4, 4, 4>>,
+  neg |-> <<2, 1, 4, 4>>,
+  seen |-> <<0, 0>>,
+  data |-> <<0, 0, 0, 0>>,
+  order |-> <<1, 2, 3, 4>>,
+  left |-> {},
+  phase |-> "peer",
+  n |-> 4,
+  peerPos |-> <<2, 1, 1, 2>>,
+  peerNeg |-> <<4, 4, 4, 4>>,
+  peerLeft |-> 1..4,
+  peerVote |-> <<"pending", "pending">> ]
+
+State 16: <PeerReady line 58, col 2 to line 59, col 38 of module CpdCycle>
+s = [ pc |-> <<"P3", "P3">>,
+  high |-> 3,
+  pos |-> <<4, 4, 4, 4>>,
+  neg |-> <<2, 1, 4, 4>>,
+  seen |-> <<0, 0>>,
+  data |-> <<0, 0, 0, 0>>,
+  order |-> <<1, 2, 3, 4>>,
+  left |-> {},
+  phase |-> "resume",
+  n |-> 4,
+  peerPos |-> <<2, 1, 1, 2>>,
+  peerNeg |-> <<4, 4, 4, 4>>,
+  peerLeft |-> 1..4,
+  peerVote |-> <<"pending", "pending">> ]
+
+State 17: <PeerUpdate(1) line 73, col 2 to line 76, col 78 of module CpdCycle>
+s = [ pc |-> <<"P3", "P3">>,
+  high |-> 3,
+  pos |-> <<4, 4, 4, 4>>,
+  neg |-> <<2, 1, 4, 4>>,
+  seen |-> <<0, 0>>,
+  data |-> <<0, 0, 0, 0>>,
+  order |-> <<1, 2, 3, 4>>,
+  left |-> {},
+  phase |-> "resume",
+  n |-> 4,
+  peerPos |-> <<2, 1, 1, 2>>,
+  peerNeg |-> <<4, 4, 4, 4>>,
+  peerLeft |-> 1..4,
+  peerVote |-> <<"restart", "pending">> ]
+
+State 18: <Validate(1) line 62, col 2 to line 65, col 82 of module CpdCycle>
+s = [ pc |-> <<"P5", "P3">>,
+  high |-> 3,
+  pos |-> <<4, 4, 4, 4>>,
+  neg |-> <<2, 1, 4, 4>>,
+  seen |-> <<0, 0>>,
+  data |-> <<0, 0, 0, 0>>,
+  order |-> <<1, 2, 3, 4>>,
+  left |-> {},
+  phase |-> "resume",
+  n |-> 4,
+  peerPos |-> <<2, 1, 1, 2>>,
+  peerNeg |-> <<4, 4, 4, 4>>,
+  peerLeft |-> 1..4,
+  peerVote |-> <<"restart", "pending">> ]
+
+State 19: <Update(1) line 68, col 2 to line 71, col 75 of module CpdCycle>
+s = [ pc |-> <<"prepared", "P3">>,
+  high |-> 3,
+  pos |-> <<4, 4, 4, 4>>,
+  neg |-> <<2, 1, 4, 4>>,
+  seen |-> <<0, 0>>,
+  data |-> <<0, 0, 0, 0>>,
+  order |-> <<1, 2, 3, 4>>,
+  left |-> {},
+  phase |-> "resume",
+  n |-> 4,
+  peerPos |-> <<2, 1, 1, 2>>,
+  peerNeg |-> <<4, 4, 4, 4>>,
+  peerLeft |-> 1..4,
+  peerVote |-> <<"restart", "pending">> ]
+
+State 20: <Votes(1) line 78, col 2 to line 80, col 106 of module CpdCycle>
+s = [ pc |-> <<"abort", "P3">>,
+  high |-> 3,
+  pos |-> <<4, 4, 4, 4>>,
+  neg |-> <<2, 1, 4, 4>>,
+  seen |-> <<0, 0>>,
+  data |-> <<0, 0, 0, 0>>,
+  order |-> <<1, 2, 3, 4>>,
+  left |-> {},
+  phase |-> "resume",
+  n |-> 4,
+  peerPos |-> <<2, 1, 1, 2>>,
+  peerNeg |-> <<4, 4, 4, 4>>,
+  peerLeft |-> 1..4,
+  peerVote |-> <<"restart", "pending">> ]
+
+State 21: <Validate(2) line 62, col 2 to line 65, col 82 of module CpdCycle>
+s = [ pc |-> <<"abort", "P5">>,
+  high |-> 3,
+  pos |-> <<4, 4, 4, 4>>,
+  neg |-> <<2, 1, 4, 4>>,
+  seen |-> <<0, 0>>,
+  data |-> <<0, 0, 0, 0>>,
+  order |-> <<1, 2, 3, 4>>,
+  left |-> {},
+  phase |-> "resume",
+  n |-> 4,
+  peerPos |-> <<2, 1, 1, 2>>,
+  peerNeg |-> <<4, 4, 4, 4>>,
+  peerLeft |-> 1..4,
+  peerVote |-> <<"restart", "pending">> ]
+
+State 22: <Update(2) line 68, col 2 to line 71, col 75 of module CpdCycle>
+s = [ pc |-> <<"abort", "prepared">>,
+  high |-> 3,
+  pos |-> <<4, 4, 4, 4>>,
+  neg |-> <<2, 1, 4, 4>>,
+  seen |-> <<0, 0>>,
+  data |-> <<0, 0, 0, 0>>,
+  order |-> <<1, 2, 3, 4>>,
+  left |-> {},
+  phase |-> "resume",
+  n |-> 4,
+  peerPos |-> <<2, 1, 1, 2>>,
+  peerNeg |-> <<4, 4, 4, 4>>,
+  peerLeft |-> 1..4,
+  peerVote |-> <<"restart", "pending">> ]
+
+State 23: <PeerUpdate(2) line 73, col 2 to line 76, col 78 of module CpdCycle>
+s = [ pc |-> <<"abort", "prepared">>,
+  high |-> 3,
+  pos |-> <<4, 4, 4, 4>>,
+  neg |-> <<2, 1, 4, 4>>,
+  seen |-> <<0, 0>>,
+  data |-> <<0, 0, 0, 0>>,
+  order |-> <<1, 2, 3, 4>>,
+  left |-> {},
+  phase |-> "resume",
+  n |-> 4,
+  peerPos |-> <<2, 1, 1, 2>>,
+  peerNeg |-> <<4, 4, 4, 4>>,
+  peerLeft |-> 1..4,
+  peerVote |-> <<"restart", "restart">> ]
+
+State 24: <Votes(2) line 78, col 2 to line 80, col 106 of module CpdCycle>
+s = [ pc |-> <<"abort", "abort">>,
+  high |-> 3,
+  pos |-> <<4, 4, 4, 4>>,
+  neg |-> <<2, 1, 4, 4>>,
+  seen |-> <<0, 0>>,
+  data |-> <<0, 0, 0, 0>>,
+  order |-> <<1, 2, 3, 4>>,
+  left |-> {},
+  phase |-> "resume",
+  n |-> 4,
+  peerPos |-> <<2, 1, 1, 2>>,
+  peerNeg |-> <<4, 4, 4, 4>>,
+  peerLeft |-> 1..4,
+  peerVote |-> <<"restart", "restart">> ]
+
+3969 states generated, 1538 distinct states found, 24 states left on queue.
+The depth of the complete state graph search is 24.
+Finished in 00s

@@ -1,0 +1,92 @@
+TLC2 Version 2026.12.16.022133 (rev: 7c00e6c)
+Semantic processing of module Naturals
+Semantic processing of module Resend
+Linting of module Resend
+Starting...
+Computing initial states...
+Finished computing initial states: 1 distinct state generated.
+Error: Invariant NoSwitch is violated.
+Error: The behavior up to this point is:
+State 1: <Initial predicate>
+s = [ pc |-> "retry",
+  map |-> 1,
+  epoch |-> 30,
+  restarted |-> FALSE,
+  payload |-> <<"A", "B", "C">>,
+  durable |-> 1,
+  fence |-> 0,
+  abort |-> "idle" ]
+
+State 2: <Observe line 11, col 2 to line 12, col 79 of module Resend>
+s = [ pc |-> "trigger",
+  map |-> 2,
+  epoch |-> 30,
+  restarted |-> FALSE,
+  payload |-> <<"A", "B", "C">>,
+  durable |-> 1,
+  fence |-> 0,
+  abort |-> "idle" ]
+
+State 3: <Check line 36, col 2 to line 37, col 31 of module Resend>
+s = [ pc |-> "trigger",
+  map |-> 2,
+  epoch |-> 30,
+  restarted |-> FALSE,
+  payload |-> <<"A", "B", "C">>,
+  durable |-> 1,
+  fence |-> 2,
+  abort |-> "idle" ]
+
+State 4: <Trigger line 14, col 2 to line 15, col 66 of module Resend>
+s = [ pc |-> "restart",
+  map |-> 2,
+  epoch |-> 30,
+  restarted |-> FALSE,
+  payload |-> <<"A", "B", "C">>,
+  durable |-> 1,
+  fence |-> 2,
+  abort |-> "idle" ]
+
+State 5: <Restart line 17, col 2 to line 18, col 68 of module Resend>
+s = [ pc |-> "choose",
+  map |-> 2,
+  epoch |-> 0,
+  restarted |-> TRUE,
+  payload |-> <<"A", "B", "C">>,
+  durable |-> 1,
+  fence |-> 2,
+  abort |-> "idle" ]
+
+State 6: <Choose line 20, col 2 to line 23, col 76 of module Resend>
+s = [ pc |-> "send",
+  map |-> 2,
+  epoch |-> 30,
+  restarted |-> TRUE,
+  payload |-> <<"B", "C">>,
+  durable |-> 1,
+  fence |-> 2,
+  abort |-> "idle" ]
+
+State 7: <Server line 25, col 2 to line 29, col 50 of module Resend>
+s = [ pc |-> "prepared",
+  map |-> 2,
+  epoch |-> 30,
+  restarted |-> TRUE,
+  payload |-> <<"B", "C">>,
+  durable |-> 1,
+  fence |-> 2,
+  abort |-> "idle" ]
+
+State 8: <RefreshMbs line 32, col 2 to line 34, col 70 of module Resend>
+s = [ pc |-> "handled",
+  map |-> 2,
+  epoch |-> 30,
+  restarted |-> TRUE,
+  payload |-> <<"B", "C">>,
+  durable |-> 2,
+  fence |-> 2,
+  abort |-> "idle" ]
+
+27 states generated, 21 distinct states found, 2 states left on queue.
+The depth of the complete state graph search is 8.
+Finished in 00s

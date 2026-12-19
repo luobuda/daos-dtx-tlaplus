@@ -1,0 +1,23 @@
+Error: Invariant SingleOwner is violated.
+Error: The behavior up to this point is:
+State 1: <Initial predicate>
+d = [ phase |-> "active",
+  signals |-> 0,
+  starts |-> 1,
+  copies |-> 0,
+  backend |-> "idle",
+  reserved |-> FALSE,
+  retry |-> FALSE ]
+
+State 2: <Resend line 16, col 3 to line 17, col 84 of module Dispatch>
+d = [ phase |-> "active",
+  signals |-> 0,
+  starts |-> 2,
+  copies |-> 0,
+  backend |-> "idle",
+  reserved |-> FALSE,
+  retry |-> TRUE ]
+
+4 states generated, 4 distinct states found, 0 states left on queue.
+The depth of the complete state graph search is 3.
+Finished in 00s

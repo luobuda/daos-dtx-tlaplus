@@ -1,0 +1,31 @@
+Error: Invariant SameLeader is violated.
+Error: The behavior up to this point is:
+State 1: <Initial predicate>
+b = [ pc |-> "index",
+  io |-> "blocked",
+  leader |-> "none",
+  client |-> "none",
+  orphan |-> TRUE,
+  ready |-> FALSE,
+  copy |-> "none",
+  net |-> FALSE,
+  stopping |-> FALSE,
+  active |-> TRUE,
+  freed |-> FALSE ]
+
+State 2: <Next line 40, col 10 to line 40, col 60 of module Boot>
+b = [ pc |-> "scan",
+  io |-> "blocked",
+  leader |-> "third",
+  client |-> "drain",
+  orphan |-> TRUE,
+  ready |-> FALSE,
+  copy |-> "none",
+  net |-> FALSE,
+  stopping |-> FALSE,
+  active |-> TRUE,
+  freed |-> FALSE ]
+
+2 states generated, 2 distinct states found, 0 states left on queue.
+The depth of the complete state graph search is 2.
+Finished in 00s

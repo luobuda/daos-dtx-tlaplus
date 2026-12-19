@@ -1,0 +1,25 @@
+Error: Invariant NoTLS is violated.
+Error: The behavior up to this point is:
+State 1: <Initial predicate>
+o = [ tls |-> TRUE,
+  pc |-> "io",
+  slot |-> "old",
+  leader |-> FALSE,
+  child |-> TRUE,
+  freed |-> FALSE,
+  lost |-> FALSE,
+  second |-> FALSE ]
+
+State 2: <YieldIO line 9, col 3 to line 10, col 57 of module Owner>
+o = [ tls |-> TRUE,
+  pc |-> "wait",
+  slot |-> "old",
+  leader |-> FALSE,
+  child |-> TRUE,
+  freed |-> FALSE,
+  lost |-> FALSE,
+  second |-> FALSE ]
+
+2 states generated, 2 distinct states found, 0 states left on queue.
+The depth of the complete state graph search is 2.
+Finished in 00s

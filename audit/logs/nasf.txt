@@ -1,0 +1,60 @@
+<TMP>/run
+Failover-none OK 0 240574 states generated, 61934 distinct states found, 0 states left on queue.
+Failover-pre19828 OK 12 Error: Invariant Agreement is violated.
+Failover-staleMap OK 12 Error: Invariant Agreement is violated.
+Failover-readmit OK 12 Error: Invariant Agreement is violated.
+Wal-none OK 0 18 states generated, 15 distinct states found, 0 states left on queue.
+Wal-lostPrepared OK 12 Error: Invariant PreparedBeforeRelease is violated.
+Wal-doubleUndo OK 12 Error: Invariant NoDoubleUndo is violated.
+Wal-rollbackCos OK 12 Error: Invariant CosAgrees is violated.
+Wal-dangling OK 12 Error: Invariant Detached is violated.
+Collective-none OK 0 182 states generated, 150 distinct states found, 0 states left on queue.
+Collective-spin OK 13 Error: Temporal property Ends was violated.
+Collective-foreign OK 12 Error: Invariant Correct is violated.
+Collective-lostBusy OK 12 Error: Invariant Correct is violated.
+Collective-oldAsMissing OK 12 Error: Invariant Correct is violated.
+Maintenance-none OK 0 415 states generated, 90 distinct states found, 0 states left on queue.
+Maintenance-underflow OK 12 Error: Invariant CountMatches is violated.
+Maintenance-yieldCount OK 12 Error: Invariant CountMatches is violated.
+Maintenance-requeue OK 12 Error: Invariant QueueSafe is violated.
+Maintenance-duplicate OK 12 Error: Invariant QueueSafe is violated.
+Maintenance-noRef OK 12 Error: Invariant Lifetime is violated.
+Maintenance-flushStop OK 12 Error: Invariant QueueSafe is violated.
+Boot-none OK 0 120 states generated, 60 distinct states found, 0 states left on queue.
+Boot-skipScan OK 12 Error: Invariant Resolved is violated.
+Boot-noGate OK 12 Error: Invariant NoStale is violated.
+Boot-splitElection OK 12 Error: Invariant SameLeader is violated.
+Boot-skipDrain OK 12 Error: Invariant SameLeader is violated.
+Boot-skipNet OK 12 Error: Invariant Resolved is violated.
+Boot-skipOrphan OK 12 Error: Invariant Resolved is violated.
+Boot-earlyRebuild OK 12 Error: Invariant Barrier is violated.
+Boot-noWait OK 12 Error: Invariant NoLiveFree is violated.
+Cpd-none OK 0 91 states generated, 50 distinct states found, 0 states left on queue.
+Cpd-sameEpoch OK 12 Error: Invariant SingleSponsor is violated.
+Cpd-readOnly OK 12 Error: Invariant Modified is violated.
+Cpd-reuse OK 12 Error: Invariant Valid is violated.
+Cpd-sameMap OK 12 Error: Invariant Valid is violated.
+Cpd-noOp OK 12 Error: Invariant Evidence is violated.
+Partial-none OK 0 55 states generated, 28 distinct states found, 0 states left on queue.
+Partial-dropHeader OK 12 Error: Invariant KeepEvidence is violated.
+Partial-undoPartial OK 12 Error: Invariant NoUndo is violated.
+Partial-staleNegative OK 12 Error: Invariant NoUndo is violated.
+Replay-none OK 0 22 states generated, 22 distinct states found, 0 states left on queue.
+Replay-noIndex OK 13 Error: Temporal property Progress was violated.
+Replay-earlyMissing OK 12 Error: Invariant NoMissing is violated.
+Replay-resurrect OK 12 Error: Invariant IndexSafe is violated.
+Replay-trustOld OK 12 Error: Invariant HeaderOnly is violated.
+Replay-retainRecords OK 12 Error: Invariant HeaderOnly is violated.
+Replay-notPrepared OK 12 Error: Invariant Recovered is violated.
+Replay-clearEarly OK 12 Error: Invariant ExactlyOnce is violated.
+Dispatch-none OK 0 16 states generated, 16 distinct states found, 0 states left on queue.
+Dispatch-doubleSignal OK 12 Error: Invariant SingleSignal is violated.
+Dispatch-secondOwner OK 12 Error: Invariant SingleOwner is violated.
+Dispatch-duplicateId OK 12 Error: Invariant SingleCopy is violated.
+Dispatch-invalidTx OK 12 Error: Invariant ValidTx is violated.
+Owner-none OK 0 62 states generated, 42 distinct states found, 0 states left on queue.
+Owner-tls OK 12 Error: Invariant NoTLS is violated.
+Owner-cleanupLeader OK 12 Error: Invariant OwnEntry is violated.
+Owner-wrongSlot OK 12 Error: Invariant OwnEntry is violated.
+Owner-again OK 12 Error: Invariant NoRepeat is violated.
+Owner-freeChild OK 12 Error: Invariant HandleLive is violated.

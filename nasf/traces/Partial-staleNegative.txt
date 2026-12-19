@@ -1,0 +1,77 @@
+Error: Invariant NoUndo is violated.
+Error: The behavior up to this point is:
+State 1: <Initial predicate>
+p = [ data |-> FALSE,
+  header |-> "active",
+  f2 |-> "P",
+  crash |-> FALSE,
+  refresh |-> "idle",
+  undo |-> FALSE,
+  removed |-> FALSE ]
+
+State 2: <Local line 10, col 3 to line 12, col 83 of module Partial>
+p = [ data |-> TRUE,
+  header |-> "partial",
+  f2 |-> "P",
+  crash |-> FALSE,
+  refresh |-> "idle",
+  undo |-> FALSE,
+  removed |-> FALSE ]
+
+State 3: <Ask line 26, col 3 to line 27, col 38 of module Partial>
+p = [ data |-> TRUE,
+  header |-> "partial",
+  f2 |-> "P",
+  crash |-> FALSE,
+  refresh |-> "rpc",
+  undo |-> FALSE,
+  removed |-> FALSE ]
+
+State 4: <Retry line 17, col 3 to line 18, col 31 of module Partial>
+p = [ data |-> TRUE,
+  header |-> "partial",
+  f2 |-> "C",
+  crash |-> FALSE,
+  refresh |-> "rpc",
+  undo |-> FALSE,
+  removed |-> FALSE ]
+
+State 5: <Ack line 20, col 3 to line 21, col 35 of module Partial>
+p = [ data |-> TRUE,
+  header |-> "C",
+  f2 |-> "C",
+  crash |-> FALSE,
+  refresh |-> "rpc",
+  undo |-> FALSE,
+  removed |-> FALSE ]
+
+State 6: <Collect line 29, col 3 to line 30, col 37 of module Partial>
+p = [ data |-> TRUE,
+  header |-> "C",
+  f2 |-> "C",
+  crash |-> FALSE,
+  refresh |-> "rpc",
+  undo |-> FALSE,
+  removed |-> TRUE ]
+
+State 7: <Reply line 32, col 3 to line 33, col 73 of module Partial>
+p = [ data |-> TRUE,
+  header |-> "C",
+  f2 |-> "C",
+  crash |-> FALSE,
+  refresh |-> "absent",
+  undo |-> FALSE,
+  removed |-> TRUE ]
+
+State 8: <Apply line 35, col 3 to line 38, col 37 of module Partial>
+p = [ data |-> TRUE,
+  header |-> "C",
+  f2 |-> "A",
+  crash |-> FALSE,
+  refresh |-> "idle",
+  undo |-> FALSE,
+  removed |-> TRUE ]
+
+52 states generated, 30 distinct states found, 2 states left on queue.
+The depth of the complete state graph search is 9.
+Finished in 00s

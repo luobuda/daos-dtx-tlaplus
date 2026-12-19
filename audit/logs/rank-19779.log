@@ -1,0 +1,28 @@
+TLC2 Version 2026.12.16.022133 (rev: 7c00e6c)
+Parsing file <REPO>/audit/CollectiveCheck.tla
+Parsing file <REPO>/CheckRules.tla
+Parsing file <TMP>/run/Integers.tla (jar:file:<TLA2TOOLS_JAR>!/tla2sany/StandardModules/Integers.tla)
+Parsing file <TMP>/run/Naturals.tla (jar:file:<TLA2TOOLS_JAR>!/tla2sany/StandardModules/Naturals.tla)
+Semantic processing of module Naturals
+Semantic processing of module Integers
+Semantic processing of module CheckRules
+Semantic processing of module CollectiveCheck
+Linting of module CheckRules
+Linting of module CollectiveCheck
+Starting...
+Computing initial states...
+Computed 2 initial states...
+Computed 4 initial states...
+Computed 8 initial states...
+Computed 16 initial states...
+Computed 32 initial states...
+Computed 64 initial states...
+Finished computing initial states: 72 distinct states generated.
+Model checking completed. No error has been found.
+  Estimates of the probability that TLC did not check all reachable states
+  because two distinct states had the same fingerprint:
+  calculated (optimistic):  val = 1.4E-15
+436 states generated, 368 distinct states found, 0 states left on queue.
+The depth of the complete state graph search is 4.
+The average outdegree of the complete state graph is 1 (minimum is 0, the maximum 2 and the 95th percentile is 2).
+Finished in 00s

@@ -1,0 +1,57 @@
+TLC2 Version 2026.12.16.022133 (rev: 7c00e6c)
+Parsing file <REPO>/audit/CollectiveCheck.tla
+Parsing file <REPO>/CheckRules.tla
+Parsing file <TMP>/run/Integers.tla (jar:file:<TLA2TOOLS_JAR>!/tla2sany/StandardModules/Integers.tla)
+Parsing file <TMP>/run/Naturals.tla (jar:file:<TLA2TOOLS_JAR>!/tla2sany/StandardModules/Naturals.tla)
+Semantic processing of module Naturals
+Semantic processing of module Integers
+Semantic processing of module CheckRules
+Semantic processing of module CollectiveCheck
+Linting of module CheckRules
+Linting of module CollectiveCheck
+Starting...
+Computing initial states...
+Computed 2 initial states...
+Computed 4 initial states...
+Computed 8 initial states...
+Computed 16 initial states...
+Computed 32 initial states...
+Computed 64 initial states...
+Finished computing initial states: 72 distinct states generated.
+Error: Invariant Foreign is violated.
+Error: The behavior up to this point is:
+State 1: <Initial predicate>
+q = [ replies |-> <<-2, -2>>,
+  left |-> {1, 2},
+  acc |-> 0,
+  state |-> "check",
+  oid |-> TRUE,
+  answer |-> "pending" ]
+
+State 2: <Receive line 10, col 2 to line 16, col 42 of module CollectiveCheck>
+q = [ replies |-> <<-2, -2>>,
+  left |-> {2},
+  acc |-> -2,
+  state |-> "check",
+  oid |-> TRUE,
+  answer |-> "pending" ]
+
+State 3: <Receive line 10, col 2 to line 16, col 42 of module CollectiveCheck>
+q = [ replies |-> <<-2, -2>>,
+  left |-> {},
+  acc |-> -2,
+  state |-> "check",
+  oid |-> TRUE,
+  answer |-> "pending" ]
+
+State 4: <Report line 18, col 2 to line 26, col 58 of module CollectiveCheck>
+q = [ replies |-> <<-2, -2>>,
+  left |-> {},
+  acc |-> -2,
+  state |-> "done",
+  oid |-> TRUE,
+  answer |-> "skip" ]
+
+436 states generated, 368 distinct states found, 0 states left on queue.
+The depth of the complete state graph search is 4.
+Finished in 00s

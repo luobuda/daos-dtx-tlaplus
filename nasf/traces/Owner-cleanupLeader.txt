@@ -1,0 +1,45 @@
+Error: Invariant OwnEntry is violated.
+Error: The behavior up to this point is:
+State 1: <Initial predicate>
+o = [ pc |-> "io",
+  slot |-> "old",
+  tls |-> TRUE,
+  leader |-> FALSE,
+  child |-> TRUE,
+  freed |-> FALSE,
+  lost |-> FALSE,
+  second |-> FALSE ]
+
+State 2: <YieldIO line 9, col 3 to line 10, col 57 of module Owner>
+o = [ pc |-> "wait",
+  slot |-> "old",
+  tls |-> FALSE,
+  leader |-> FALSE,
+  child |-> TRUE,
+  freed |-> FALSE,
+  lost |-> FALSE,
+  second |-> FALSE ]
+
+State 3: <Promote line 14, col 3 to line 15, col 36 of module Owner>
+o = [ pc |-> "wait",
+  slot |-> "old",
+  tls |-> FALSE,
+  leader |-> TRUE,
+  child |-> TRUE,
+  freed |-> FALSE,
+  lost |-> FALSE,
+  second |-> FALSE ]
+
+State 4: <Cleanup line 17, col 3 to line 18, col 57 of module Owner>
+o = [ pc |-> "wait",
+  slot |-> "absent",
+  tls |-> FALSE,
+  leader |-> TRUE,
+  child |-> TRUE,
+  freed |-> FALSE,
+  lost |-> TRUE,
+  second |-> FALSE ]
+
+18 states generated, 14 distinct states found, 6 states left on queue.
+The depth of the complete state graph search is 5.
+Finished in 00s

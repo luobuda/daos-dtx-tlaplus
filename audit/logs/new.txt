@@ -1,0 +1,11 @@
+ReduceCheck 225 C comparisons PASS
+Upstream 225 C comparisons PASS
+slot-local trace Wire 15
+slot-19832 PASS 16
+slot-witness trace NoSecond 16
+rank-local trace Foreign 368
+rank-19779 PASS 368
+old-bio trace AckDurable 20
+wait-error trace AckDurable 16
+bio-19822 PASS 12
+bio-witness trace NoRetry 12

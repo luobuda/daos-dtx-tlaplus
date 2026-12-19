@@ -1,0 +1,26 @@
+64 inputs per implementation (includes unreachable tuples), differing indices: [7, 8, 12, 19, 20, 23, 24, 28, 36, 40, 44]
+master-all 175 Conditional trace ['<<"condA", "insertA", "update">>,']
+pr-all 3375 PASS
+master-punchA 8 Conditional trace ['<<"punchA", "put", "update">>,']
+pr-punchA 26 PASS
+witness-punchA 26 NoBaz trace ['<<"punchA", "put", "update">>,']
+master-punchD 8 Conditional trace ['<<"punchD", "put", "update">>,']
+pr-punchD 26 PASS
+witness-punchD 26 NoBaz trace ['<<"punchD", "put", "update">>,']
+master-insertA 177 CheckinsertA trace ['<<"condA", "insertA", "insertA">>,']
+master-insertD 200 CheckinsertD trace ['<<"condD", "insertA", "insertD">>,']
+master-condA 181 CheckcondA trace ['<<"condA", "insertA", "condA">>,']
+master-condD 204 CheckcondD trace ['<<"condD", "insertA", "condD">>,']
+master-post 1512 KeyState trace ['<<"update", "condA", "insertA">>,']
+snapshot-none 20738 PASS
+snapshot-dirty 5256 SnapshotOK trace ['<<"update", "update", "update">>,']
+snapshot-noReadTS 7832 SnapshotOK trace ['<<"update", "update", "update">>,']
+snapshot-noBound 7607 BoundOK trace ['<<"update", "update", "update">>,']
+cluster-pr 47300 PASS
+cluster-master 1146 ReadAgreement
+cluster-failover 2263 AfterRecovery
+refresh-master 65 AfterRecovery
+refresh-pr 65 PASS
+refresh-witness 65 NoRefreshCommit
+cluster-dirty 24 NoLeak
+cluster-stale 1756 NoOld

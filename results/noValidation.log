@@ -1,0 +1,62 @@
+TLC2 Version 2026.12.16.022133 (rev: 7c00e6c)
+Parsing file <REPO>/Local.tla
+Parsing file <TMP>/run/Naturals.tla (jar:file:<TLA2TOOLS_JAR>!/tla2sany/StandardModules/Naturals.tla)
+Semantic processing of module Naturals
+Semantic processing of module Local
+Linting of module Local
+Starting...
+Computing initial states...
+Finished computing initial states: 1 distinct state generated.
+Error: Invariant NoResurrection is violated.
+Error: The behavior up to this point is:
+State 1: <Initial predicate>
+x = [ e |-> 1,
+  h |-> 1,
+  phase |-> "active",
+  b |-> "none",
+  ops |-> {},
+  done |-> {},
+  ack |-> FALSE,
+  visible |-> {},
+  reboot |-> FALSE,
+  indexed |-> TRUE,
+  validate |-> FALSE,
+  badEpoch |-> FALSE,
+  pending |-> {},
+  failed |-> FALSE ]
+
+State 2: <Next line 98, col 13 to line 98, col 59 of module Local>
+x = [ e |-> 1,
+  h |-> 1,
+  phase |-> "A",
+  b |-> "none",
+  ops |-> {},
+  done |-> {1},
+  ack |-> FALSE,
+  visible |-> {},
+  reboot |-> FALSE,
+  indexed |-> TRUE,
+  validate |-> TRUE,
+  badEpoch |-> FALSE,
+  pending |-> {},
+  failed |-> FALSE ]
+
+State 3: <LeaderEnd line 61, col 3 to line 69, col 48 of module Local>
+x = [ e |-> 1,
+  h |-> 0,
+  phase |-> "M",
+  b |-> "none",
+  ops |-> {},
+  done |-> {1},
+  ack |-> TRUE,
+  visible |-> {},
+  reboot |-> FALSE,
+  indexed |-> TRUE,
+  validate |-> FALSE,
+  badEpoch |-> FALSE,
+  pending |-> {},
+  failed |-> FALSE ]
+
+67 states generated, 25 distinct states found, 8 states left on queue.
+The depth of the complete state graph search is 6.
+Finished in 00s

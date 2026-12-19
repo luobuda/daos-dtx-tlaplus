@@ -1,0 +1,25 @@
+Error: Invariant NoMissing is violated.
+Error: The behavior up to this point is:
+State 1: <Initial predicate>
+r = [ disk |-> "partial",
+  pc |-> "open",
+  entry |-> "none",
+  record |-> FALSE,
+  applied |-> 0,
+  need |-> FALSE,
+  failed |-> FALSE,
+  exposed |-> FALSE ]
+
+State 2: <Check line 24, col 3 to line 25, col 37 of module Replay>
+r = [ disk |-> "partial",
+  pc |-> "open",
+  entry |-> "none",
+  record |-> FALSE,
+  applied |-> 0,
+  need |-> FALSE,
+  failed |-> FALSE,
+  exposed |-> TRUE ]
+
+9 states generated, 9 distinct states found, 5 states left on queue.
+The depth of the complete state graph search is 2.
+Finished in 00s

@@ -1,0 +1,61 @@
+--- a/src/vos/vos_ts.c
++++ b/src/vos/vos_ts.c
+@@ -51,30 +51,34 @@
+ 
+ 	wcache = &entry->te_w_cache;
+ 
+-	if (entry->te_negative == NULL) {
+-		/* No negative entry.  This is likely the container level, so
+-		 * just update the global entries
+-		 */
+-		dest = &ts_table->tt_w_cache;
+-		if (entry->te_ts.tp_ts_rl > ts_table->tt_ts_rl) {
+-			vos_ts_copy(&ts_table->tt_ts_rl, &ts_table->tt_tx_rl,
+-				    entry->te_ts.tp_ts_rl,
+-				    &entry->te_ts.tp_tx_rl);
+-		}
+-		if (entry->te_ts.tp_ts_rh > ts_table->tt_ts_rh) {
+-			vos_ts_copy(&ts_table->tt_ts_rh, &ts_table->tt_tx_rh,
+-				    entry->te_ts.tp_ts_rh,
+-				    &entry->te_ts.tp_tx_rh);
+-		}
+-		goto update_w_cache;
+-	}
+-
+-	dest = &entry->te_negative->te_w_cache;
+-	vos_ts_rl_update(entry->te_negative, entry->te_ts.tp_ts_rl,
+-			 &entry->te_ts.tp_tx_rl);
+-	vos_ts_rh_update(entry->te_negative, entry->te_ts.tp_ts_rh,
+-			 &entry->te_ts.tp_tx_rh);
+-update_w_cache:
++	/* Experiment: when equal epochs carry different XIDs, keep no sole owner. */
++	struct vos_ts_entry *neg = entry->te_negative;
++	dest = neg ? &neg->te_w_cache : &ts_table->tt_w_cache;
++
++	{
++		daos_epoch_t *ts = neg ? &neg->te_ts.tp_ts_rl : &ts_table->tt_ts_rl;
++		struct dtx_id *id = neg ? &neg->te_ts.tp_tx_rl : &ts_table->tt_tx_rl;
++		const struct dtx_id *from = &entry->te_ts.tp_tx_rl;
++		daos_epoch_t time = entry->te_ts.tp_ts_rl;
++
++		if (time > *ts)
++			vos_ts_copy(ts, id, time, from);
++		else if (time == *ts && !daos_dti_equal(id, from))
++			memset(id, 0, sizeof(*id));
++	}
++
++	{
++		daos_epoch_t *ts = neg ? &neg->te_ts.tp_ts_rh : &ts_table->tt_ts_rh;
++		struct dtx_id *id = neg ? &neg->te_ts.tp_tx_rh : &ts_table->tt_tx_rh;
++		const struct dtx_id *from = &entry->te_ts.tp_tx_rh;
++		daos_epoch_t time = entry->te_ts.tp_ts_rh;
++
++		if (time > *ts)
++			vos_ts_copy(ts, id, time, from);
++		else if (time == *ts && !daos_dti_equal(id, from))
++			memset(id, 0, sizeof(*id));
++	}
++
+ 	vos_ts_update_wcache(dest, wcache->wc_ts_w[0]);
+ 	vos_ts_update_wcache(dest, wcache->wc_ts_w[1]);
+ 

@@ -1,0 +1,66 @@
+Error: Temporal property Ends was violated.
+
+Error: The following behavior constitutes a counter-example:
+
+State 1: <Initial predicate>
+c = [ reply |-> <<"none", "none">>,
+  todo |-> {1, 2},
+  acc |-> "empty",
+  decision |-> "poll",
+  tick |-> FALSE ]
+
+State 2: <Receive line 16, col 3 to line 17, col 84 of module Collective>
+c = [ reply |-> <<"none", "none">>,
+  todo |-> {2},
+  acc |-> "none",
+  decision |-> "poll",
+  tick |-> FALSE ]
+
+State 3: <Receive line 16, col 3 to line 17, col 84 of module Collective>
+c = [ reply |-> <<"none", "none">>,
+  todo |-> {},
+  acc |-> "none",
+  decision |-> "poll",
+  tick |-> FALSE ]
+
+State 4: <Resolve line 19, col 3 to line 26, col 34 of module Collective>
+c = [ reply |-> <<"none", "none">>,
+  todo |-> {},
+  acc |-> "none",
+  decision |-> "retry",
+  tick |-> FALSE ]
+
+State 5: <Retry line 28, col 3 to line 30, col 109 of module Collective>
+c = [ reply |-> <<"none", "none">>,
+  todo |-> {1, 2},
+  acc |-> "empty",
+  decision |-> "poll",
+  tick |-> TRUE ]
+
+State 6: <Receive line 16, col 3 to line 17, col 84 of module Collective>
+c = [ reply |-> <<"none", "none">>,
+  todo |-> {2},
+  acc |-> "none",
+  decision |-> "poll",
+  tick |-> TRUE ]
+
+State 7: <Receive line 16, col 3 to line 17, col 84 of module Collective>
+c = [ reply |-> <<"none", "none">>,
+  todo |-> {},
+  acc |-> "none",
+  decision |-> "poll",
+  tick |-> TRUE ]
+
+State 8: <Resolve line 19, col 3 to line 26, col 34 of module Collective>
+c = [ reply |-> <<"none", "none">>,
+  todo |-> {},
+  acc |-> "none",
+  decision |-> "retry",
+  tick |-> TRUE ]
+
+Back to state 1: <Retry line 28, col 3 to line 30, col 109 of module Collective>
+
+Finished checking temporal properties in 00s
+189 states generated, 155 distinct states found, 0 states left on queue.
+The depth of the complete state graph search is 8.
+Finished in 00s

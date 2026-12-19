@@ -1,0 +1,35 @@
+Error: Invariant HeaderOnly is violated.
+Error: The behavior up to this point is:
+State 1: <Initial predicate>
+r = [ disk |-> "legacy",
+  pc |-> "open",
+  entry |-> "none",
+  record |-> FALSE,
+  applied |-> 0,
+  need |-> FALSE,
+  failed |-> FALSE,
+  exposed |-> FALSE ]
+
+State 2: <Schedule line 11, col 3 to line 12, col 35 of module Replay>
+r = [ disk |-> "legacy",
+  pc |-> "index",
+  entry |-> "none",
+  record |-> FALSE,
+  applied |-> 0,
+  need |-> FALSE,
+  failed |-> FALSE,
+  exposed |-> FALSE ]
+
+State 3: <Load line 14, col 3 to line 22, col 39 of module Replay>
+r = [ disk |-> "legacy",
+  pc |-> "ready",
+  entry |-> "header",
+  record |-> TRUE,
+  applied |-> 0,
+  need |-> FALSE,
+  failed |-> FALSE,
+  exposed |-> FALSE ]
+
+21 states generated, 21 distinct states found, 0 states left on queue.
+The depth of the complete state graph search is 5.
+Finished in 00s

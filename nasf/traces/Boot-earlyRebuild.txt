@@ -1,0 +1,31 @@
+Error: Invariant Barrier is violated.
+Error: The behavior up to this point is:
+State 1: <Initial predicate>
+b = [ pc |-> "index",
+  io |-> "blocked",
+  leader |-> "none",
+  client |-> "none",
+  orphan |-> TRUE,
+  ready |-> FALSE,
+  copy |-> "none",
+  net |-> FALSE,
+  stopping |-> FALSE,
+  active |-> TRUE,
+  freed |-> FALSE ]
+
+State 2: <Scan line 29, col 3 to line 31, col 79 of module Boot>
+b = [ pc |-> "index",
+  io |-> "blocked",
+  leader |-> "none",
+  client |-> "none",
+  orphan |-> TRUE,
+  ready |-> FALSE,
+  copy |-> "dirty",
+  net |-> FALSE,
+  stopping |-> FALSE,
+  active |-> TRUE,
+  freed |-> FALSE ]
+
+7 states generated, 6 distinct states found, 2 states left on queue.
+The depth of the complete state graph search is 3.
+Finished in 00s

@@ -1,0 +1,23 @@
+Error: Invariant CountMatches is violated.
+Error: The behavior up to this point is:
+State 1: <Initial predicate>
+m = [ disk |-> {1, 2},
+  index |-> {},
+  count |-> 0,
+  closing |-> FALSE,
+  listed |-> 1,
+  worker |-> FALSE,
+  ref |-> FALSE ]
+
+State 2: <Insert line 16, col 3 to line 18, col 62 of module Maintenance>
+m = [ disk |-> {1, 2, 3},
+  index |-> {3},
+  count |-> 0,
+  closing |-> FALSE,
+  listed |-> 1,
+  worker |-> FALSE,
+  ref |-> FALSE ]
+
+10 states generated, 9 distinct states found, 5 states left on queue.
+The depth of the complete state graph search is 3.
+Finished in 00s

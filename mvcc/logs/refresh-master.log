@@ -1,0 +1,329 @@
+TLC2 Version 2026.12.16.022133 (rev: 7c00e6c)
+Parsing file <REPO>/ClusterRead.tla
+Parsing file <REPO>/Cluster.tla
+Parsing file <REPO>/ILogTable.tla
+Parsing file <REPO>/CheckRules.tla
+Parsing file <TMP>/run/Integers.tla (jar:file:<TLA2TOOLS_JAR>!/tla2sany/StandardModules/Integers.tla)
+Parsing file <TMP>/run/Naturals.tla (jar:file:<TLA2TOOLS_JAR>!/tla2sany/StandardModules/Naturals.tla)
+Semantic processing of module Naturals
+Semantic processing of module Integers
+Semantic processing of module CheckRules
+Semantic processing of module Cluster
+Semantic processing of module ILogTable
+Semantic processing of module ClusterRead
+Linting of module CheckRules
+Linting of module Cluster
+Linting of module ILogTable
+Linting of module ClusterRead
+Starting...
+Computing initial states...
+Finished computing initial states: 1 distinct state generated.
+Error: Invariant AfterRecovery is violated.
+Error: The behavior up to this point is:
+State 1: <Initial predicate>
+s = [ orphan |-> FALSE,
+  st |-> <<"N", "N", "N">>,
+  ack |-> FALSE,
+  down |-> {},
+  owner |-> "run",
+  replies |-> {},
+  old |-> {},
+  fence |-> {},
+  rs |-> "idle",
+  ref |-> "idle",
+  reqVer |-> 0,
+  updated |-> {},
+  seen |-> {},
+  lostM |-> FALSE ]
+
+State 2: <RecoveryPath line 27, col 7 to line 27, col 101 of module ClusterRead>
+s = [ orphan |-> FALSE,
+  st |-> <<"W", "N", "N">>,
+  ack |-> FALSE,
+  down |-> {},
+  owner |-> "run",
+  replies |-> {},
+  old |-> {},
+  fence |-> {},
+  rs |-> "idle",
+  ref |-> "idle",
+  reqVer |-> 0,
+  updated |-> {},
+  seen |-> {},
+  lostM |-> FALSE ]
+
+State 3: <RecoveryPath line 27, col 7 to line 27, col 101 of module ClusterRead>
+s = [ orphan |-> FALSE,
+  st |-> <<"P", "N", "N">>,
+  ack |-> FALSE,
+  down |-> {},
+  owner |-> "run",
+  replies |-> {},
+  old |-> {},
+  fence |-> {},
+  rs |-> "idle",
+  ref |-> "idle",
+  reqVer |-> 0,
+  updated |-> {},
+  seen |-> {},
+  lostM |-> FALSE ]
+
+State 4: <RecoveryPath line 27, col 7 to line 27, col 101 of module ClusterRead>
+s = [ orphan |-> FALSE,
+  st |-> <<"P", "W", "N">>,
+  ack |-> FALSE,
+  down |-> {},
+  owner |-> "run",
+  replies |-> {},
+  old |-> {},
+  fence |-> {},
+  rs |-> "idle",
+  ref |-> "idle",
+  reqVer |-> 0,
+  updated |-> {},
+  seen |-> {},
+  lostM |-> FALSE ]
+
+State 5: <RecoveryPath line 27, col 7 to line 27, col 101 of module ClusterRead>
+s = [ orphan |-> FALSE,
+  st |-> <<"P", "P", "N">>,
+  ack |-> FALSE,
+  down |-> {},
+  owner |-> "run",
+  replies |-> {},
+  old |-> {},
+  fence |-> {},
+  rs |-> "idle",
+  ref |-> "idle",
+  reqVer |-> 0,
+  updated |-> {},
+  seen |-> {},
+  lostM |-> FALSE ]
+
+State 6: <RecoveryPath line 27, col 7 to line 27, col 101 of module ClusterRead>
+s = [ orphan |-> FALSE,
+  st |-> <<"P", "P", "N">>,
+  ack |-> FALSE,
+  down |-> {},
+  owner |-> "run",
+  replies |-> {2},
+  old |-> {},
+  fence |-> {},
+  rs |-> "idle",
+  ref |-> "idle",
+  reqVer |-> 0,
+  updated |-> {},
+  seen |-> {},
+  lostM |-> FALSE ]
+
+State 7: <RecoveryPath line 27, col 7 to line 27, col 101 of module ClusterRead>
+s = [ orphan |-> FALSE,
+  st |-> <<"P", "P", "W">>,
+  ack |-> FALSE,
+  down |-> {},
+  owner |-> "run",
+  replies |-> {2},
+  old |-> {},
+  fence |-> {},
+  rs |-> "idle",
+  ref |-> "idle",
+  reqVer |-> 0,
+  updated |-> {},
+  seen |-> {},
+  lostM |-> FALSE ]
+
+State 8: <RecoveryPath line 27, col 7 to line 27, col 101 of module ClusterRead>
+s = [ orphan |-> FALSE,
+  st |-> <<"P", "P", "P">>,
+  ack |-> FALSE,
+  down |-> {},
+  owner |-> "run",
+  replies |-> {2},
+  old |-> {},
+  fence |-> {},
+  rs |-> "idle",
+  ref |-> "idle",
+  reqVer |-> 0,
+  updated |-> {},
+  seen |-> {},
+  lostM |-> FALSE ]
+
+State 9: <RecoveryPath line 27, col 7 to line 27, col 101 of module ClusterRead>
+s = [ orphan |-> FALSE,
+  st |-> <<"P", "P", "P">>,
+  ack |-> FALSE,
+  down |-> {},
+  owner |-> "run",
+  replies |-> {2, 3},
+  old |-> {},
+  fence |-> {},
+  rs |-> "idle",
+  ref |-> "idle",
+  reqVer |-> 0,
+  updated |-> {},
+  seen |-> {},
+  lostM |-> FALSE ]
+
+State 10: <RecoveryPath line 27, col 7 to line 27, col 101 of module ClusterRead>
+s = [ orphan |-> FALSE,
+  st |-> <<"M", "P", "P">>,
+  ack |-> FALSE,
+  down |-> {},
+  owner |-> "reply",
+  replies |-> {},
+  old |-> {},
+  fence |-> {},
+  rs |-> "idle",
+  ref |-> "idle",
+  reqVer |-> 0,
+  updated |-> {},
+  seen |-> {},
+  lostM |-> FALSE ]
+
+State 11: <RecoveryPath line 27, col 7 to line 27, col 101 of module ClusterRead>
+s = [ orphan |-> FALSE,
+  st |-> <<"M", "P", "P">>,
+  ack |-> TRUE,
+  down |-> {},
+  owner |-> "ok",
+  replies |-> {},
+  old |-> {},
+  fence |-> {},
+  rs |-> "idle",
+  ref |-> "idle",
+  reqVer |-> 0,
+  updated |-> {},
+  seen |-> {},
+  lostM |-> FALSE ]
+
+State 12: <RecoveryPath line 27, col 7 to line 27, col 101 of module ClusterRead>
+s = [ orphan |-> FALSE,
+  st |-> <<"M", "P", "P">>,
+  ack |-> TRUE,
+  down |-> {1},
+  owner |-> "gone",
+  replies |-> {},
+  old |-> {},
+  fence |-> {},
+  rs |-> "idle",
+  ref |-> "idle",
+  reqVer |-> 0,
+  updated |-> {},
+  seen |-> {},
+  lostM |-> FALSE ]
+
+State 13: <RecoveryPath line 28, col 7 to line 28, col 82 of module ClusterRead>
+s = [ orphan |-> FALSE,
+  st |-> <<"M", "P", "P">>,
+  ack |-> TRUE,
+  down |-> {1},
+  owner |-> "gone",
+  replies |-> {},
+  old |-> {},
+  fence |-> {2},
+  rs |-> "check",
+  ref |-> "idle",
+  reqVer |-> 0,
+  updated |-> {},
+  seen |-> {},
+  lostM |-> FALSE ]
+
+State 14: <RecoveryPath line 28, col 7 to line 28, col 82 of module ClusterRead>
+s = [ orphan |-> FALSE,
+  st |-> <<"M", "P", "P">>,
+  ack |-> TRUE,
+  down |-> {1},
+  owner |-> "gone",
+  replies |-> {},
+  old |-> {},
+  fence |-> {2, 3},
+  rs |-> "yes",
+  ref |-> "idle",
+  reqVer |-> 0,
+  updated |-> {},
+  seen |-> {},
+  lostM |-> FALSE ]
+
+State 15: <RecoveryPath line 28, col 7 to line 28, col 82 of module ClusterRead>
+s = [ orphan |-> FALSE,
+  st |-> <<"M", "M", "P">>,
+  ack |-> TRUE,
+  down |-> {1},
+  owner |-> "gone",
+  replies |-> {},
+  old |-> {},
+  fence |-> {2, 3},
+  rs |-> "idle",
+  ref |-> "idle",
+  reqVer |-> 0,
+  updated |-> {},
+  seen |-> {},
+  lostM |-> FALSE ]
+
+State 16: <RecoveryPath line 28, col 7 to line 28, col 82 of module ClusterRead>
+s = [ orphan |-> FALSE,
+  st |-> <<"M", "M", "P">>,
+  ack |-> TRUE,
+  down |-> {1},
+  owner |-> "gone",
+  replies |-> {},
+  old |-> {},
+  fence |-> {2, 3},
+  rs |-> "idle",
+  ref |-> "rpc",
+  reqVer |-> 2,
+  updated |-> {},
+  seen |-> {},
+  lostM |-> FALSE ]
+
+State 17: <RecoveryPath line 28, col 7 to line 28, col 82 of module ClusterRead>
+s = [ orphan |-> FALSE,
+  st |-> <<"M", "M", "P">>,
+  ack |-> TRUE,
+  down |-> {1},
+  owner |-> "gone",
+  replies |-> {},
+  old |-> {},
+  fence |-> {2, 3},
+  rs |-> "idle",
+  ref |-> "commit",
+  reqVer |-> 2,
+  updated |-> {},
+  seen |-> {},
+  lostM |-> FALSE ]
+
+State 18: <RecoveryPath line 28, col 7 to line 28, col 82 of module ClusterRead>
+s = [ orphan |-> FALSE,
+  st |-> <<"M", "M", "C">>,
+  ack |-> TRUE,
+  down |-> {1},
+  owner |-> "gone",
+  replies |-> {},
+  old |-> {},
+  fence |-> {2, 3},
+  rs |-> "idle",
+  ref |-> "idle",
+  reqVer |-> 0,
+  updated |-> {},
+  seen |-> {},
+  lostM |-> FALSE ]
+
+State 19: <RecoveryPath line 28, col 7 to line 28, col 82 of module ClusterRead>
+s = [ orphan |-> FALSE,
+  st |-> <<"M", "C", "C">>,
+  ack |-> TRUE,
+  down |-> {1},
+  owner |-> "gone",
+  replies |-> {},
+  old |-> {},
+  fence |-> {2, 3},
+  rs |-> "idle",
+  ref |-> "idle",
+  reqVer |-> 0,
+  updated |-> {},
+  seen |-> {},
+  lostM |-> FALSE ]
+
+131 states generated, 65 distinct states found, 0 states left on queue.
+The depth of the complete state graph search is 19.
+Finished in 00s

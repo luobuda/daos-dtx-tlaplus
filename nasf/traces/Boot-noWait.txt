@@ -1,0 +1,44 @@
+Error: Invariant NoLiveFree is violated.
+Error: The behavior up to this point is:
+State 1: <Initial predicate>
+b = [ pc |-> "index",
+  io |-> "blocked",
+  leader |-> "none",
+  client |-> "none",
+  orphan |-> TRUE,
+  ready |-> FALSE,
+  copy |-> "none",
+  net |-> FALSE,
+  stopping |-> FALSE,
+  active |-> TRUE,
+  freed |-> FALSE ]
+
+State 2: <Stop line 33, col 3 to line 33, col 53 of module Boot>
+b = [ pc |-> "index",
+  io |-> "blocked",
+  leader |-> "none",
+  client |-> "none",
+  orphan |-> TRUE,
+  ready |-> FALSE,
+  copy |-> "none",
+  net |-> FALSE,
+  stopping |-> TRUE,
+  active |-> TRUE,
+  freed |-> FALSE ]
+
+State 3: <Free line 38, col 3 to line 39, col 35 of module Boot>
+b = [ pc |-> "index",
+  io |-> "blocked",
+  leader |-> "none",
+  client |-> "none",
+  orphan |-> TRUE,
+  ready |-> FALSE,
+  copy |-> "none",
+  net |-> FALSE,
+  stopping |-> TRUE,
+  active |-> TRUE,
+  freed |-> TRUE ]
+
+21 states generated, 14 distinct states found, 6 states left on queue.
+The depth of the complete state graph search is 4.
+Finished in 00s

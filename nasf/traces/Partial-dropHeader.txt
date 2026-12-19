@@ -1,0 +1,23 @@
+Error: Invariant KeepEvidence is violated.
+Error: The behavior up to this point is:
+State 1: <Initial predicate>
+p = [ data |-> FALSE,
+  header |-> "active",
+  f2 |-> "P",
+  crash |-> FALSE,
+  refresh |-> "idle",
+  undo |-> FALSE,
+  removed |-> FALSE ]
+
+State 2: <Local line 10, col 3 to line 12, col 83 of module Partial>
+p = [ data |-> TRUE,
+  header |-> "C",
+  f2 |-> "P",
+  crash |-> FALSE,
+  refresh |-> "idle",
+  undo |-> FALSE,
+  removed |-> FALSE ]
+
+2 states generated, 2 distinct states found, 0 states left on queue.
+The depth of the complete state graph search is 2.
+Finished in 00s

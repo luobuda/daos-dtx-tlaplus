@@ -1,0 +1,25 @@
+Error: Invariant Modified is violated.
+Error: The behavior up to this point is:
+State 1: <Initial predicate>
+x = [ reads |-> {},
+  accepted |-> {},
+  phase |-> "new",
+  dirty |-> FALSE,
+  changed |-> FALSE,
+  handle |-> TRUE,
+  durable |-> FALSE,
+  remote |-> FALSE ]
+
+State 2: <Pack line 16, col 3 to line 17, col 67 of module Cpd>
+x = [ reads |-> {},
+  accepted |-> {},
+  phase |-> "wait",
+  dirty |-> FALSE,
+  changed |-> FALSE,
+  handle |-> TRUE,
+  durable |-> FALSE,
+  remote |-> FALSE ]
+
+6 states generated, 6 distinct states found, 2 states left on queue.
+The depth of the complete state graph search is 3.
+Finished in 00s

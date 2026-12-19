@@ -1,0 +1,127 @@
+TLC2 Version 2026.12.16.022133 (rev: 7c00e6c)
+Parsing file <REPO>/Snapshot.tla
+Parsing file <REPO>/MVCC.tla
+Parsing file <TMP>/run/Naturals.tla (jar:file:<TLA2TOOLS_JAR>!/tla2sany/StandardModules/Naturals.tla)
+Parsing file <TMP>/run/Sequences.tla (jar:file:<TLA2TOOLS_JAR>!/tla2sany/StandardModules/Sequences.tla)
+Parsing file <REPO>/ILogTable.tla
+Semantic processing of module Naturals
+Semantic processing of module Sequences
+Semantic processing of module ILogTable
+Semantic processing of module MVCC
+Semantic processing of module Snapshot
+Linting of module ILogTable
+Linting of module MVCC
+Linting of module Snapshot
+Starting...
+Computing initial states...
+Finished computing initial states: 1 distinct state generated.
+Error: Invariant SnapshotOK is violated.
+Error: The behavior up to this point is:
+State 1: <Initial predicate>
+/\ r = [after |-> FALSE, epoch |-> 0, bound |-> 0, outcome |-> "idle"]
+/\ x = [ phase |-> "run",
+  published |-> "foo",
+  hist |-> <<>>,
+  refVal |-> "foo",
+  d |-> [p |-> 0, u |-> 0],
+  a |-> [p |-> 0, u |-> 0],
+  refD |-> TRUE,
+  refA |-> TRUE,
+  val |-> <<0, "foo">>,
+  read |-> "-",
+  rc |-> "-",
+  want |-> "-" ]
+
+State 2: <Reader line 10, col 2 to line 20, col 80 of module Snapshot>
+/\ r = [after |-> FALSE, epoch |-> 2, bound |-> 2, outcome |-> "foo"]
+/\ x = [ phase |-> "run",
+  published |-> "foo",
+  hist |-> <<>>,
+  refVal |-> "foo",
+  d |-> [p |-> 0, u |-> 0],
+  a |-> [p |-> 0, u |-> 0],
+  refD |-> TRUE,
+  refA |-> TRUE,
+  val |-> <<0, "foo">>,
+  read |-> "-",
+  rc |-> "-",
+  want |-> "-" ]
+
+State 3: <WriteStep line 24, col 2 to line 27, col 95 of module Snapshot>
+/\ r = [after |-> FALSE, epoch |-> 2, bound |-> 2, outcome |-> "foo"]
+/\ x = [ phase |-> "run",
+  published |-> "foo",
+  hist |-> <<"update">>,
+  refVal |-> "first",
+  d |-> [p |-> 0, u |-> 0],
+  a |-> [p |-> 0, u |-> 0],
+  refD |-> TRUE,
+  refA |-> TRUE,
+  val |-> <<1, "first">>,
+  read |-> "-",
+  rc |-> "OK",
+  want |-> "OK" ]
+
+State 4: <WriteStep line 24, col 2 to line 27, col 95 of module Snapshot>
+/\ r = [after |-> FALSE, epoch |-> 2, bound |-> 2, outcome |-> "foo"]
+/\ x = [ phase |-> "run",
+  published |-> "foo",
+  hist |-> <<"update", "update">>,
+  refVal |-> "bar",
+  d |-> [p |-> 0, u |-> 0],
+  a |-> [p |-> 0, u |-> 0],
+  refD |-> TRUE,
+  refA |-> TRUE,
+  val |-> <<2, "bar">>,
+  read |-> "-",
+  rc |-> "OK",
+  want |-> "OK" ]
+
+State 5: <WriteStep line 24, col 2 to line 27, col 95 of module Snapshot>
+/\ r = [after |-> FALSE, epoch |-> 2, bound |-> 2, outcome |-> "foo"]
+/\ x = [ phase |-> "run",
+  published |-> "foo",
+  hist |-> <<"update", "update", "update">>,
+  refVal |-> "baz",
+  d |-> [p |-> 0, u |-> 0],
+  a |-> [p |-> 0, u |-> 0],
+  refD |-> TRUE,
+  refA |-> TRUE,
+  val |-> <<3, "baz">>,
+  read |-> "-",
+  rc |-> "OK",
+  want |-> "OK" ]
+
+State 6: <WriteStep line 24, col 2 to line 27, col 95 of module Snapshot>
+/\ r = [after |-> FALSE, epoch |-> 2, bound |-> 2, outcome |-> "foo"]
+/\ x = [ phase |-> "P",
+  published |-> "foo",
+  hist |-> <<"update", "update", "update">>,
+  refVal |-> "baz",
+  d |-> [p |-> 0, u |-> 0],
+  a |-> [p |-> 0, u |-> 0],
+  refD |-> TRUE,
+  refA |-> TRUE,
+  val |-> <<3, "baz">>,
+  read |-> "-",
+  rc |-> "OK",
+  want |-> "OK" ]
+
+State 7: <WriteStep line 24, col 2 to line 27, col 95 of module Snapshot>
+/\ r = [after |-> FALSE, epoch |-> 2, bound |-> 2, outcome |-> "foo"]
+/\ x = [ phase |-> "M",
+  published |-> "baz",
+  hist |-> <<"update", "update", "update">>,
+  refVal |-> "baz",
+  d |-> [p |-> 0, u |-> 0],
+  a |-> [p |-> 0, u |-> 0],
+  refD |-> TRUE,
+  refA |-> TRUE,
+  val |-> <<3, "baz">>,
+  read |-> "-",
+  rc |-> "OK",
+  want |-> "OK" ]
+
+11886 states generated, 7864 distinct states found, 3548 states left on queue.
+The depth of the complete state graph search is 7.
+Finished in 00s

@@ -1,0 +1,73 @@
+TLC2 Version 2026.12.16.022133 (rev: 7c00e6c)
+Parsing file <REPO>/ClusterRead.tla
+Parsing file <REPO>/Cluster.tla
+Parsing file <REPO>/ILogTable.tla
+Parsing file <REPO>/CheckRules.tla
+Parsing file <TMP>/run/Integers.tla (jar:file:<TLA2TOOLS_JAR>!/tla2sany/StandardModules/Integers.tla)
+Parsing file <TMP>/run/Naturals.tla (jar:file:<TLA2TOOLS_JAR>!/tla2sany/StandardModules/Naturals.tla)
+Semantic processing of module Naturals
+Semantic processing of module Integers
+Semantic processing of module CheckRules
+Semantic processing of module Cluster
+Semantic processing of module ILogTable
+Semantic processing of module ClusterRead
+Linting of module CheckRules
+Linting of module Cluster
+Linting of module ILogTable
+Linting of module ClusterRead
+Starting...
+Computing initial states...
+Finished computing initial states: 1 distinct state generated.
+Error: Invariant NoLeak is violated.
+Error: The behavior up to this point is:
+State 1: <Initial predicate>
+s = [ orphan |-> FALSE,
+  st |-> <<"N", "N", "N">>,
+  ack |-> FALSE,
+  down |-> {},
+  owner |-> "run",
+  replies |-> {},
+  old |-> {},
+  fence |-> {},
+  rs |-> "idle",
+  ref |-> "idle",
+  reqVer |-> 0,
+  updated |-> {},
+  seen |-> {},
+  lostM |-> FALSE ]
+
+State 2: <Stage(1) line 23, col 3 to line 26, col 57 of module Cluster>
+s = [ orphan |-> FALSE,
+  st |-> <<"W", "N", "N">>,
+  ack |-> FALSE,
+  down |-> {},
+  owner |-> "run",
+  replies |-> {},
+  old |-> {},
+  fence |-> {},
+  rs |-> "idle",
+  ref |-> "idle",
+  reqVer |-> 0,
+  updated |-> {},
+  seen |-> {},
+  lostM |-> FALSE ]
+
+State 3: <Stage(1) line 23, col 3 to line 26, col 57 of module Cluster>
+s = [ orphan |-> FALSE,
+  st |-> <<"P", "N", "N">>,
+  ack |-> FALSE,
+  down |-> {},
+  owner |-> "run",
+  replies |-> {},
+  old |-> {},
+  fence |-> {},
+  rs |-> "idle",
+  ref |-> "idle",
+  reqVer |-> 0,
+  updated |-> {},
+  seen |-> {},
+  lostM |-> FALSE ]
+
+30 states generated, 24 distinct states found, 15 states left on queue.
+The depth of the complete state graph search is 4.
+Finished in 00s

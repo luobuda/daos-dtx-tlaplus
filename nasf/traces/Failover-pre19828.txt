@@ -1,0 +1,187 @@
+Error: Invariant Agreement is violated.
+Error: The behavior up to this point is:
+State 1: <Initial predicate>
+/\ s = [ down |-> {},
+  fence |-> {},
+  st |-> <<"N", "N", "N">>,
+  ref |-> "idle",
+  old |-> {},
+  owner |-> "run",
+  ack |-> FALSE,
+  replies |-> {},
+  rs |-> "idle",
+  updated |-> {},
+  seen |-> {} ]
+/\ restart = "up"
+
+State 2: <Step line 29, col 13 to line 29, col 93 of module Failover>
+/\ s = [ down |-> {},
+  fence |-> {},
+  st |-> <<"N", "W", "N">>,
+  ref |-> "idle",
+  old |-> {},
+  owner |-> "run",
+  ack |-> FALSE,
+  replies |-> {},
+  rs |-> "idle",
+  updated |-> {},
+  seen |-> {} ]
+/\ restart = "up"
+
+State 3: <Step line 29, col 13 to line 29, col 93 of module Failover>
+/\ s = [ down |-> {},
+  fence |-> {},
+  st |-> <<"N", "P", "N">>,
+  ref |-> "idle",
+  old |-> {},
+  owner |-> "run",
+  ack |-> FALSE,
+  replies |-> {},
+  rs |-> "idle",
+  updated |-> {},
+  seen |-> {} ]
+/\ restart = "up"
+
+State 4: <Step line 29, col 13 to line 29, col 93 of module Failover>
+/\ s = [ down |-> {},
+  fence |-> {},
+  st |-> <<"N", "P", "W">>,
+  ref |-> "idle",
+  old |-> {},
+  owner |-> "run",
+  ack |-> FALSE,
+  replies |-> {},
+  rs |-> "idle",
+  updated |-> {},
+  seen |-> {} ]
+/\ restart = "up"
+
+State 5: <Step line 29, col 13 to line 29, col 93 of module Failover>
+/\ s = [ down |-> {},
+  fence |-> {},
+  st |-> <<"N", "P", "P">>,
+  ref |-> "idle",
+  old |-> {},
+  owner |-> "run",
+  ack |-> FALSE,
+  replies |-> {},
+  rs |-> "idle",
+  updated |-> {},
+  seen |-> {} ]
+/\ restart = "up"
+
+State 6: <Step line 29, col 13 to line 29, col 93 of module Failover>
+/\ s = [ down |-> {},
+  fence |-> {},
+  st |-> <<"N", "P", "P">>,
+  ref |-> "idle",
+  old |-> {2, 3},
+  owner |-> "aborting",
+  ack |-> FALSE,
+  replies |-> {},
+  rs |-> "idle",
+  updated |-> {},
+  seen |-> {} ]
+/\ restart = "up"
+
+State 7: <Step line 29, col 13 to line 29, col 93 of module Failover>
+/\ s = [ down |-> {1},
+  fence |-> {},
+  st |-> <<"N", "P", "P">>,
+  ref |-> "idle",
+  old |-> {2, 3},
+  owner |-> "gone",
+  ack |-> FALSE,
+  replies |-> {},
+  rs |-> "idle",
+  updated |-> {},
+  seen |-> {} ]
+/\ restart = "up"
+
+State 8: <Step line 29, col 13 to line 29, col 93 of module Failover>
+/\ s = [ down |-> {1},
+  fence |-> {2},
+  st |-> <<"N", "P", "P">>,
+  ref |-> "idle",
+  old |-> {2, 3},
+  owner |-> "gone",
+  ack |-> FALSE,
+  replies |-> {},
+  rs |-> "check",
+  updated |-> {},
+  seen |-> {} ]
+/\ restart = "up"
+
+State 9: <Step line 29, col 13 to line 29, col 93 of module Failover>
+/\ s = [ down |-> {1},
+  fence |-> {2, 3},
+  st |-> <<"N", "P", "P">>,
+  ref |-> "idle",
+  old |-> {2, 3},
+  owner |-> "gone",
+  ack |-> FALSE,
+  replies |-> {},
+  rs |-> "yes",
+  updated |-> {},
+  seen |-> {} ]
+/\ restart = "up"
+
+State 10: <Reboot line 7, col 3 to line 9, col 54 of module Failover>
+/\ s = [ down |-> {1},
+  fence |-> {2},
+  st |-> <<"N", "P", "P">>,
+  ref |-> "idle",
+  old |-> {2, 3},
+  owner |-> "gone",
+  ack |-> FALSE,
+  replies |-> {},
+  rs |-> "yes",
+  updated |-> {},
+  seen |-> {} ]
+/\ restart = "boot"
+
+State 11: <MapReady line 11, col 3 to line 14, col 40 of module Failover>
+/\ s = [ down |-> {1},
+  fence |-> {2},
+  st |-> <<"N", "P", "P">>,
+  ref |-> "idle",
+  old |-> {2, 3},
+  owner |-> "gone",
+  ack |-> FALSE,
+  replies |-> {},
+  rs |-> "yes",
+  updated |-> {},
+  seen |-> {} ]
+/\ restart = "v2"
+
+State 12: <Step line 29, col 13 to line 29, col 93 of module Failover>
+/\ s = [ down |-> {1},
+  fence |-> {2},
+  st |-> <<"N", "M", "P">>,
+  ref |-> "idle",
+  old |-> {2, 3},
+  owner |-> "gone",
+  ack |-> FALSE,
+  replies |-> {},
+  rs |-> "idle",
+  updated |-> {},
+  seen |-> {} ]
+/\ restart = "v2"
+
+State 13: <Step line 29, col 13 to line 29, col 93 of module Failover>
+/\ s = [ down |-> {1},
+  fence |-> {2},
+  st |-> <<"N", "M", "B">>,
+  ref |-> "idle",
+  old |-> {2},
+  owner |-> "gone",
+  ack |-> FALSE,
+  replies |-> {},
+  rs |-> "idle",
+  updated |-> {},
+  seen |-> {} ]
+/\ restart = "v2"
+
+10766 states generated, 3661 distinct states found, 975 states left on queue.
+The depth of the complete state graph search is 14.
+Finished in 00s

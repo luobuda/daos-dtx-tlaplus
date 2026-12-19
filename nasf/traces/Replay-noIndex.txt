@@ -1,0 +1,19 @@
+Error: Temporal property Progress was violated.
+
+Error: The following behavior constitutes a counter-example:
+
+State 1: <Initial predicate>
+r = [ disk |-> "legacy",
+  pc |-> "open",
+  entry |-> "none",
+  record |-> FALSE,
+  applied |-> 0,
+  need |-> FALSE,
+  failed |-> FALSE,
+  exposed |-> FALSE ]
+
+State 2: Stuttering
+Finished checking temporal properties in 00s
+5 states generated, 5 distinct states found, 0 states left on queue.
+The depth of the complete state graph search is 1.
+Finished in 00s

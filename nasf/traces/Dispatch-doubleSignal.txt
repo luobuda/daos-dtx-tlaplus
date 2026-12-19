@@ -1,0 +1,32 @@
+Error: Invariant SingleSignal is violated.
+Error: The behavior up to this point is:
+State 1: <Initial predicate>
+d = [ phase |-> "active",
+  signals |-> 0,
+  starts |-> 1,
+  copies |-> 0,
+  backend |-> "idle",
+  reserved |-> FALSE,
+  retry |-> FALSE ]
+
+State 2: <SendError line 10, col 3 to line 11, col 53 of module Dispatch>
+d = [ phase |-> "error",
+  signals |-> 1,
+  starts |-> 1,
+  copies |-> 0,
+  backend |-> "idle",
+  reserved |-> FALSE,
+  retry |-> FALSE ]
+
+State 3: <Caller line 13, col 3 to line 14, col 88 of module Dispatch>
+d = [ phase |-> "stop",
+  signals |-> 2,
+  starts |-> 1,
+  copies |-> 0,
+  backend |-> "idle",
+  reserved |-> FALSE,
+  retry |-> FALSE ]
+
+10 states generated, 10 distinct states found, 3 states left on queue.
+The depth of the complete state graph search is 4.
+Finished in 00s

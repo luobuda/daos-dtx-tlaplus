@@ -1,0 +1,23 @@
+Error: Invariant SingleCopy is violated.
+Error: The behavior up to this point is:
+State 1: <Initial predicate>
+d = [ phase |-> "active",
+  signals |-> 0,
+  starts |-> 1,
+  copies |-> 0,
+  backend |-> "idle",
+  reserved |-> FALSE,
+  retry |-> FALSE ]
+
+State 2: <Dispatch line 19, col 3 to line 21, col 82 of module Dispatch>
+d = [ phase |-> "sent",
+  signals |-> 1,
+  starts |-> 1,
+  copies |-> 2,
+  backend |-> "active",
+  reserved |-> FALSE,
+  retry |-> FALSE ]
+
+7 states generated, 7 distinct states found, 2 states left on queue.
+The depth of the complete state graph search is 3.
+Finished in 00s

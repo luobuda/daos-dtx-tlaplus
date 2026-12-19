@@ -1,0 +1,70 @@
+TLC2 Version 2026.12.16.022133 (rev: 7c00e6c)
+Parsing file <REPO>/audit/BioReuse.tla
+Parsing file <TMP>/run/Naturals.tla (jar:file:<TLA2TOOLS_JAR>!/tla2sany/StandardModules/Naturals.tla)
+Semantic processing of module Naturals
+Semantic processing of module BioReuse
+Linting of module BioReuse
+Starting...
+Computing initial states...
+Finished computing initial states: 1 distinct state generated.
+Error: Invariant AckDurable is violated.
+Error: The behavior up to this point is:
+State 1: <Initial predicate>
+s = [ a |-> "post",
+  io |-> TRUE,
+  block |-> "A",
+  disk |-> "old",
+  ack |-> FALSE,
+  waitError |-> FALSE ]
+
+State 2: <Abort line 8, col 10 to line 8, col 52 of module BioReuse>
+s = [ a |-> "cancel",
+  io |-> TRUE,
+  block |-> "A",
+  disk |-> "old",
+  ack |-> FALSE,
+  waitError |-> FALSE ]
+
+State 3: <WaitError line 9, col 14 to line 10, col 46 of module BioReuse>
+s = [ a |-> "cancel",
+  io |-> TRUE,
+  block |-> "A",
+  disk |-> "old",
+  ack |-> FALSE,
+  waitError |-> TRUE ]
+
+State 4: <Cancel line 12, col 11 to line 14, col 52 of module BioReuse>
+s = [ a |-> "end",
+  io |-> TRUE,
+  block |-> "free",
+  disk |-> "old",
+  ack |-> FALSE,
+  waitError |-> TRUE ]
+
+State 5: <Reserve line 15, col 12 to line 15, col 57 of module BioReuse>
+s = [ a |-> "end",
+  io |-> TRUE,
+  block |-> "B",
+  disk |-> "old",
+  ack |-> FALSE,
+  waitError |-> TRUE ]
+
+State 6: <Commit line 16, col 11 to line 16, col 74 of module BioReuse>
+s = [ a |-> "end",
+  io |-> TRUE,
+  block |-> "B",
+  disk |-> "B",
+  ack |-> TRUE,
+  waitError |-> TRUE ]
+
+State 7: <Land line 11, col 9 to line 11, col 55 of module BioReuse>
+s = [ a |-> "end",
+  io |-> FALSE,
+  block |-> "B",
+  disk |-> "A",
+  ack |-> TRUE,
+  waitError |-> TRUE ]
+
+20 states generated, 16 distinct states found, 0 states left on queue.
+The depth of the complete state graph search is 7.
+Finished in 00s

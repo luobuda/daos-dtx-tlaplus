@@ -1,0 +1,124 @@
+TLC2 Version 2026.12.16.022133 (rev: 7c00e6c)
+Parsing file <REPO>/audit/RestartPacking.tla
+Parsing file <TMP>/run/Naturals.tla (jar:file:<TLA2TOOLS_JAR>!/tla2sany/StandardModules/Naturals.tla)
+Semantic processing of module Naturals
+Semantic processing of module RestartPacking
+Linting of module RestartPacking
+Starting...
+Computing initial states...
+Finished computing initial states: 1 distinct state generated.
+Error: Invariant Wire is violated.
+Error: The behavior up to this point is:
+State 1: <Initial predicate>
+s = [ pc |-> "lookup",
+  exists |-> FALSE,
+  nr |-> <<0, 0>>,
+  writes |-> 0,
+  op |-> "-",
+  turn |-> 1,
+  sent |-> 0,
+  external |-> FALSE ]
+
+State 2: <Lookup line 10, col 2 to line 11, col 58 of module RestartPacking>
+s = [ pc |-> "put",
+  exists |-> FALSE,
+  nr |-> <<0, 0>>,
+  writes |-> 0,
+  op |-> "-",
+  turn |-> 1,
+  sent |-> 0,
+  external |-> FALSE ]
+
+State 3: <ExternalWrite line 20, col 2 to line 21, col 48 of module RestartPacking>
+s = [ pc |-> "put",
+  exists |-> TRUE,
+  nr |-> <<0, 0>>,
+  writes |-> 0,
+  op |-> "-",
+  turn |-> 1,
+  sent |-> 0,
+  external |-> TRUE ]
+
+State 4: <Put line 13, col 2 to line 14, col 68 of module RestartPacking>
+s = [ pc |-> "punch",
+  exists |-> TRUE,
+  nr |-> <<1, 0>>,
+  writes |-> 1,
+  op |-> "update",
+  turn |-> 1,
+  sent |-> 0,
+  external |-> TRUE ]
+
+State 5: <Punch line 16, col 2 to line 18, col 47 of module RestartPacking>
+s = [ pc |-> "pack",
+  exists |-> TRUE,
+  nr |-> <<1, 0>>,
+  writes |-> 2,
+  op |-> "update",
+  turn |-> 1,
+  sent |-> 0,
+  external |-> TRUE ]
+
+State 6: <Pack line 23, col 2 to line 24, col 47 of module RestartPacking>
+s = [ pc |-> "commit",
+  exists |-> TRUE,
+  nr |-> <<1, 0>>,
+  writes |-> 2,
+  op |-> "update",
+  turn |-> 1,
+  sent |-> 1,
+  external |-> TRUE ]
+
+State 7: <End line 26, col 2 to line 27, col 75 of module RestartPacking>
+s = [ pc |-> "restart",
+  exists |-> TRUE,
+  nr |-> <<1, 0>>,
+  writes |-> 2,
+  op |-> "update",
+  turn |-> 1,
+  sent |-> 1,
+  external |-> TRUE ]
+
+State 8: <Clean line 29, col 2 to line 31, col 52 of module RestartPacking>
+s = [ pc |-> "lookup",
+  exists |-> TRUE,
+  nr |-> <<1, 0>>,
+  writes |-> 0,
+  op |-> "-",
+  turn |-> 2,
+  sent |-> 1,
+  external |-> TRUE ]
+
+State 9: <Lookup line 10, col 2 to line 11, col 58 of module RestartPacking>
+s = [ pc |-> "punch",
+  exists |-> TRUE,
+  nr |-> <<1, 0>>,
+  writes |-> 0,
+  op |-> "-",
+  turn |-> 2,
+  sent |-> 1,
+  external |-> TRUE ]
+
+State 10: <Punch line 16, col 2 to line 18, col 47 of module RestartPacking>
+s = [ pc |-> "pack",
+  exists |-> TRUE,
+  nr |-> <<1, 0>>,
+  writes |-> 1,
+  op |-> "dkey",
+  turn |-> 2,
+  sent |-> 1,
+  external |-> TRUE ]
+
+State 11: <Pack line 23, col 2 to line 24, col 47 of module RestartPacking>
+s = [ pc |-> "commit",
+  exists |-> TRUE,
+  nr |-> <<1, 0>>,
+  writes |-> 1,
+  op |-> "dkey",
+  turn |-> 2,
+  sent |-> 1,
+  external |-> TRUE ]
+
+18 states generated, 15 distinct states found, 0 states left on queue.
+The depth of the complete state graph search is 11.
+Finished in 00s

@@ -1,0 +1,55 @@
+Error: Invariant SingleSponsor is violated.
+Error: The behavior up to this point is:
+State 1: <Initial predicate>
+x = [ reads |-> {},
+  accepted |-> {},
+  phase |-> "new",
+  dirty |-> FALSE,
+  changed |-> FALSE,
+  handle |-> TRUE,
+  durable |-> FALSE,
+  remote |-> FALSE ]
+
+State 2: <Read(1) line 9, col 3 to line 10, col 41 of module Cpd>
+x = [ reads |-> {1},
+  accepted |-> {},
+  phase |-> "new",
+  dirty |-> FALSE,
+  changed |-> FALSE,
+  handle |-> TRUE,
+  durable |-> FALSE,
+  remote |-> FALSE ]
+
+State 3: <Prepare(1) line 12, col 3 to line 13, col 44 of module Cpd>
+x = [ reads |-> {1},
+  accepted |-> {1},
+  phase |-> "new",
+  dirty |-> FALSE,
+  changed |-> FALSE,
+  handle |-> TRUE,
+  durable |-> FALSE,
+  remote |-> FALSE ]
+
+State 4: <Read(2) line 9, col 3 to line 10, col 41 of module Cpd>
+x = [ reads |-> {1, 2},
+  accepted |-> {1},
+  phase |-> "new",
+  dirty |-> FALSE,
+  changed |-> FALSE,
+  handle |-> TRUE,
+  durable |-> FALSE,
+  remote |-> FALSE ]
+
+State 5: <Prepare(2) line 12, col 3 to line 13, col 44 of module Cpd>
+x = [ reads |-> {1, 2},
+  accepted |-> {1, 2},
+  phase |-> "new",
+  dirty |-> FALSE,
+  changed |-> FALSE,
+  handle |-> TRUE,
+  durable |-> FALSE,
+  remote |-> FALSE ]
+
+92 states generated, 48 distinct states found, 22 states left on queue.
+The depth of the complete state graph search is 6.
+Finished in 00s

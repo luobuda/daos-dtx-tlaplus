@@ -1,0 +1,60 @@
+TLC2 Version 2026.12.16.022133 (rev: 7c00e6c)
+Semantic processing of module Naturals
+Semantic processing of module Pin
+Linting of module Pin
+Starting...
+Computing initial states...
+Finished computing initial states: 1 distinct state generated.
+Error: Invariant NoOverlap is violated.
+Error: The behavior up to this point is:
+State 1: <Initial predicate>
+s = [ entry |-> "P",
+  owner |-> TRUE,
+  attached |-> TRUE,
+  task |-> "idle",
+  reserve |-> FALSE,
+  need |-> FALSE,
+  pin |-> FALSE,
+  ack |-> FALSE,
+  during |-> FALSE,
+  rc |-> "none" ]
+
+State 2: <Query line 16, col 2 to line 18, col 38 of module Pin>
+s = [ entry |-> "P",
+  owner |-> TRUE,
+  attached |-> TRUE,
+  task |-> "waiting",
+  reserve |-> FALSE,
+  need |-> FALSE,
+  pin |-> FALSE,
+  ack |-> FALSE,
+  during |-> FALSE,
+  rc |-> "none" ]
+
+State 3: <Incoming line 34, col 2 to line 37, col 66 of module Pin>
+s = [ entry |-> "P",
+  owner |-> TRUE,
+  attached |-> TRUE,
+  task |-> "pin",
+  reserve |-> FALSE,
+  need |-> TRUE,
+  pin |-> TRUE,
+  ack |-> FALSE,
+  during |-> FALSE,
+  rc |-> "none" ]
+
+State 4: <End line 41, col 2 to line 46, col 30 of module Pin>
+s = [ entry |-> "P",
+  owner |-> FALSE,
+  attached |-> TRUE,
+  task |-> "pin",
+  reserve |-> FALSE,
+  need |-> FALSE,
+  pin |-> TRUE,
+  ack |-> FALSE,
+  during |-> TRUE,
+  rc |-> "ok" ]
+
+11 states generated, 9 distinct states found, 0 states left on queue.
+The depth of the complete state graph search is 5.
+Finished in 00s

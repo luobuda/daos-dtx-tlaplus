@@ -1,0 +1,110 @@
+TLC2 Version 2026.12.16.022133 (rev: 7c00e6c)
+Parsing file <REPO>/Local.tla
+Parsing file <TMP>/run/Naturals.tla (jar:file:<TLA2TOOLS_JAR>!/tla2sany/StandardModules/Naturals.tla)
+Semantic processing of module Naturals
+Semantic processing of module Local
+Linting of module Local
+Starting...
+Computing initial states...
+Finished computing initial states: 1 distinct state generated.
+Error: Invariant EpochGuard is violated.
+Error: The behavior up to this point is:
+State 1: <Initial predicate>
+x = [ e |-> 1,
+  h |-> 1,
+  phase |-> "active",
+  b |-> "none",
+  ops |-> {},
+  done |-> {},
+  ack |-> FALSE,
+  visible |-> {},
+  reboot |-> FALSE,
+  indexed |-> TRUE,
+  validate |-> FALSE,
+  badEpoch |-> FALSE,
+  pending |-> {},
+  failed |-> FALSE ]
+
+State 2: <QueueAbort line 33, col 3 to line 34, col 36 of module Local>
+x = [ e |-> 1,
+  h |-> 1,
+  phase |-> "active",
+  b |-> "none",
+  ops |-> {},
+  done |-> {},
+  ack |-> FALSE,
+  visible |-> {},
+  reboot |-> FALSE,
+  indexed |-> TRUE,
+  validate |-> FALSE,
+  badEpoch |-> FALSE,
+  pending |-> {1},
+  failed |-> FALSE ]
+
+State 3: <Crash line 85, col 3 to line 92, col 39 of module Local>
+x = [ e |-> 1,
+  h |-> 0,
+  phase |-> "A",
+  b |-> "none",
+  ops |-> {},
+  done |-> {},
+  ack |-> FALSE,
+  visible |-> {},
+  reboot |-> TRUE,
+  indexed |-> FALSE,
+  validate |-> FALSE,
+  badEpoch |-> FALSE,
+  pending |-> {1},
+  failed |-> FALSE ]
+
+State 4: <Reindex line 94, col 3 to line 94, col 51 of module Local>
+x = [ e |-> 1,
+  h |-> 0,
+  phase |-> "A",
+  b |-> "none",
+  ops |-> {},
+  done |-> {},
+  ack |-> FALSE,
+  visible |-> {},
+  reboot |-> TRUE,
+  indexed |-> TRUE,
+  validate |-> FALSE,
+  badEpoch |-> FALSE,
+  pending |-> {1},
+  failed |-> FALSE ]
+
+State 5: <Restart line 77, col 3 to line 79, col 63 of module Local>
+x = [ e |-> 2,
+  h |-> 2,
+  phase |-> "active",
+  b |-> "none",
+  ops |-> {},
+  done |-> {},
+  ack |-> FALSE,
+  visible |-> {},
+  reboot |-> TRUE,
+  indexed |-> TRUE,
+  validate |-> FALSE,
+  badEpoch |-> FALSE,
+  pending |-> {1},
+  failed |-> FALSE ]
+
+State 6: <Next line 98, col 13 to line 98, col 59 of module Local>
+x = [ e |-> 2,
+  h |-> 2,
+  phase |-> "A",
+  b |-> "none",
+  ops |-> {},
+  done |-> {2},
+  ack |-> FALSE,
+  visible |-> {},
+  reboot |-> TRUE,
+  indexed |-> TRUE,
+  validate |-> TRUE,
+  badEpoch |-> TRUE,
+  pending |-> {},
+  failed |-> FALSE ]
+
+255 states generated, 90 distinct states found, 30 states left on queue.
+The depth of the complete state graph search is 8.
+Finished in 00s

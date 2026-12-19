@@ -1,0 +1,35 @@
+Error: Invariant IndexSafe is violated.
+Error: The behavior up to this point is:
+State 1: <Initial predicate>
+r = [ disk |-> "aborted",
+  pc |-> "open",
+  entry |-> "none",
+  record |-> FALSE,
+  applied |-> 0,
+  need |-> FALSE,
+  failed |-> FALSE,
+  exposed |-> FALSE ]
+
+State 2: <Schedule line 11, col 3 to line 12, col 35 of module Replay>
+r = [ disk |-> "aborted",
+  pc |-> "index",
+  entry |-> "none",
+  record |-> FALSE,
+  applied |-> 0,
+  need |-> FALSE,
+  failed |-> FALSE,
+  exposed |-> FALSE ]
+
+State 3: <Load line 14, col 3 to line 22, col 39 of module Replay>
+r = [ disk |-> "aborted",
+  pc |-> "ready",
+  entry |-> "P",
+  record |-> FALSE,
+  applied |-> 0,
+  need |-> FALSE,
+  failed |-> FALSE,
+  exposed |-> FALSE ]
+
+14 states generated, 14 distinct states found, 3 states left on queue.
+The depth of the complete state graph search is 3.
+Finished in 00s

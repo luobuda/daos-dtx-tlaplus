@@ -1,0 +1,195 @@
+TLC2 Version 2026.12.16.022133 (rev: 7c00e6c)
+Parsing file <REPO>/Cluster.tla
+Parsing file <REPO>/CheckRules.tla
+Parsing file <TMP>/run/Integers.tla (jar:file:<TLA2TOOLS_JAR>!/tla2sany/StandardModules/Integers.tla)
+Parsing file <TMP>/run/Naturals.tla (jar:file:<TLA2TOOLS_JAR>!/tla2sany/StandardModules/Naturals.tla)
+Semantic processing of module Naturals
+Semantic processing of module Integers
+Semantic processing of module CheckRules
+Semantic processing of module Cluster
+Linting of module CheckRules
+Linting of module Cluster
+Starting...
+Computing initial states...
+Finished computing initial states: 1 distinct state generated.
+Error: Invariant NoOOM is violated.
+Error: The behavior up to this point is:
+State 1: <Initial predicate>
+s = [ down |-> {},
+  st |-> <<"N", "N", "N">>,
+  owner |-> "run",
+  ack |-> FALSE,
+  replies |-> {},
+  old |-> {},
+  fence |-> {},
+  rs |-> "idle",
+  ref |-> "idle",
+  reqVer |-> 0,
+  orphan |-> FALSE,
+  updated |-> {},
+  seen |-> {},
+  lostM |-> FALSE ]
+
+State 2: <Stage(1) line 23, col 3 to line 26, col 57 of module Cluster>
+s = [ down |-> {},
+  st |-> <<"W", "N", "N">>,
+  owner |-> "run",
+  ack |-> FALSE,
+  replies |-> {},
+  old |-> {},
+  fence |-> {},
+  rs |-> "idle",
+  ref |-> "idle",
+  reqVer |-> 0,
+  orphan |-> FALSE,
+  updated |-> {},
+  seen |-> {},
+  lostM |-> FALSE ]
+
+State 3: <Stage(1) line 23, col 3 to line 26, col 57 of module Cluster>
+s = [ down |-> {},
+  st |-> <<"P", "N", "N">>,
+  owner |-> "run",
+  ack |-> FALSE,
+  replies |-> {},
+  old |-> {},
+  fence |-> {},
+  rs |-> "idle",
+  ref |-> "idle",
+  reqVer |-> 0,
+  orphan |-> FALSE,
+  updated |-> {},
+  seen |-> {},
+  lostM |-> FALSE ]
+
+State 4: <Stage(3) line 23, col 3 to line 26, col 57 of module Cluster>
+s = [ down |-> {},
+  st |-> <<"P", "N", "W">>,
+  owner |-> "run",
+  ack |-> FALSE,
+  replies |-> {},
+  old |-> {},
+  fence |-> {},
+  rs |-> "idle",
+  ref |-> "idle",
+  reqVer |-> 0,
+  orphan |-> FALSE,
+  updated |-> {},
+  seen |-> {},
+  lostM |-> FALSE ]
+
+State 5: <Stage(2) line 23, col 3 to line 26, col 57 of module Cluster>
+s = [ down |-> {},
+  st |-> <<"P", "W", "W">>,
+  owner |-> "run",
+  ack |-> FALSE,
+  replies |-> {},
+  old |-> {},
+  fence |-> {},
+  rs |-> "idle",
+  ref |-> "idle",
+  reqVer |-> 0,
+  orphan |-> FALSE,
+  updated |-> {},
+  seen |-> {},
+  lostM |-> FALSE ]
+
+State 6: <Stage(2) line 23, col 3 to line 26, col 57 of module Cluster>
+s = [ down |-> {},
+  st |-> <<"P", "P", "W">>,
+  owner |-> "run",
+  ack |-> FALSE,
+  replies |-> {},
+  old |-> {},
+  fence |-> {},
+  rs |-> "idle",
+  ref |-> "idle",
+  reqVer |-> 0,
+  orphan |-> FALSE,
+  updated |-> {},
+  seen |-> {},
+  lostM |-> FALSE ]
+
+State 7: <PreparedReply(2) line 38, col 3 to line 41, col 43 of module Cluster>
+s = [ down |-> {},
+  st |-> <<"P", "P", "W">>,
+  owner |-> "run",
+  ack |-> FALSE,
+  replies |-> {2},
+  old |-> {},
+  fence |-> {},
+  rs |-> "idle",
+  ref |-> "idle",
+  reqVer |-> 0,
+  orphan |-> FALSE,
+  updated |-> {},
+  seen |-> {},
+  lostM |-> FALSE ]
+
+State 8: <Stage(3) line 23, col 3 to line 26, col 57 of module Cluster>
+s = [ down |-> {},
+  st |-> <<"P", "P", "P">>,
+  owner |-> "run",
+  ack |-> FALSE,
+  replies |-> {2},
+  old |-> {},
+  fence |-> {},
+  rs |-> "idle",
+  ref |-> "idle",
+  reqVer |-> 0,
+  orphan |-> FALSE,
+  updated |-> {},
+  seen |-> {},
+  lostM |-> FALSE ]
+
+State 9: <PreparedReply(3) line 38, col 3 to line 41, col 43 of module Cluster>
+s = [ down |-> {},
+  st |-> <<"P", "P", "P">>,
+  owner |-> "run",
+  ack |-> FALSE,
+  replies |-> {2, 3},
+  old |-> {},
+  fence |-> {},
+  rs |-> "idle",
+  ref |-> "idle",
+  reqVer |-> 0,
+  orphan |-> FALSE,
+  updated |-> {},
+  seen |-> {},
+  lostM |-> FALSE ]
+
+State 10: <CosFailure line 50, col 3 to line 51, col 54 of module Cluster>
+s = [ down |-> {},
+  st |-> <<"P", "P", "P">>,
+  owner |-> "reply",
+  ack |-> FALSE,
+  replies |-> {},
+  old |-> {},
+  fence |-> {},
+  rs |-> "idle",
+  ref |-> "idle",
+  reqVer |-> 0,
+  orphan |-> FALSE,
+  updated |-> {},
+  seen |-> {},
+  lostM |-> FALSE ]
+
+State 11: <Ack line 53, col 3 to line 54, col 49 of module Cluster>
+s = [ down |-> {},
+  st |-> <<"P", "P", "P">>,
+  owner |-> "ok",
+  ack |-> TRUE,
+  replies |-> {},
+  old |-> {},
+  fence |-> {},
+  rs |-> "idle",
+  ref |-> "idle",
+  reqVer |-> 0,
+  orphan |-> FALSE,
+  updated |-> {},
+  seen |-> {},
+  lostM |-> FALSE ]
+
+7597 states generated, 2423 distinct states found, 606 states left on queue.
+The depth of the complete state graph search is 12.
+Finished in 00s

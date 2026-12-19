@@ -1,0 +1,33 @@
+Error: Invariant Correct is violated.
+Error: The behavior up to this point is:
+State 1: <Initial predicate>
+c = [ reply |-> <<"none", "old">>,
+  todo |-> {1, 2},
+  acc |-> "empty",
+  decision |-> "poll",
+  tick |-> FALSE ]
+
+State 2: <Receive line 16, col 3 to line 17, col 84 of module Collective>
+c = [ reply |-> <<"none", "old">>,
+  todo |-> {2},
+  acc |-> "none",
+  decision |-> "poll",
+  tick |-> FALSE ]
+
+State 3: <Receive line 16, col 3 to line 17, col 84 of module Collective>
+c = [ reply |-> <<"none", "old">>,
+  todo |-> {},
+  acc |-> "none",
+  decision |-> "poll",
+  tick |-> FALSE ]
+
+State 4: <Resolve line 19, col 3 to line 26, col 34 of module Collective>
+c = [ reply |-> <<"none", "old">>,
+  todo |-> {},
+  acc |-> "none",
+  decision |-> "abort",
+  tick |-> FALSE ]
+
+133 states generated, 108 distinct states found, 23 states left on queue.
+The depth of the complete state graph search is 4.
+Finished in 00s

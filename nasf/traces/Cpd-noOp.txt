@@ -1,0 +1,55 @@
+Error: Invariant Evidence is violated.
+Error: The behavior up to this point is:
+State 1: <Initial predicate>
+x = [ reads |-> {},
+  accepted |-> {},
+  phase |-> "new",
+  dirty |-> FALSE,
+  changed |-> FALSE,
+  handle |-> TRUE,
+  durable |-> FALSE,
+  remote |-> FALSE ]
+
+State 2: <Read(1) line 9, col 3 to line 10, col 41 of module Cpd>
+x = [ reads |-> {1},
+  accepted |-> {},
+  phase |-> "new",
+  dirty |-> FALSE,
+  changed |-> FALSE,
+  handle |-> TRUE,
+  durable |-> FALSE,
+  remote |-> FALSE ]
+
+State 3: <Pack line 16, col 3 to line 17, col 67 of module Cpd>
+x = [ reads |-> {1},
+  accepted |-> {},
+  phase |-> "wait",
+  dirty |-> TRUE,
+  changed |-> FALSE,
+  handle |-> TRUE,
+  durable |-> FALSE,
+  remote |-> FALSE ]
+
+State 4: <Resume line 25, col 3 to line 28, col 36 of module Cpd>
+x = [ reads |-> {1},
+  accepted |-> {},
+  phase |-> "prepare",
+  dirty |-> TRUE,
+  changed |-> FALSE,
+  handle |-> TRUE,
+  durable |-> FALSE,
+  remote |-> FALSE ]
+
+State 5: <Store line 30, col 3 to line 31, col 86 of module Cpd>
+x = [ reads |-> {1},
+  accepted |-> {},
+  phase |-> "complete",
+  dirty |-> TRUE,
+  changed |-> FALSE,
+  handle |-> TRUE,
+  durable |-> FALSE,
+  remote |-> TRUE ]
+
+50 states generated, 35 distinct states found, 16 states left on queue.
+The depth of the complete state graph search is 6.
+Finished in 00s

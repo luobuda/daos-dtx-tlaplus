@@ -1,0 +1,32 @@
+Error: Invariant NoUndo is violated.
+Error: The behavior up to this point is:
+State 1: <Initial predicate>
+p = [ data |-> FALSE,
+  header |-> "active",
+  f2 |-> "P",
+  crash |-> FALSE,
+  refresh |-> "idle",
+  undo |-> FALSE,
+  removed |-> FALSE ]
+
+State 2: <Local line 10, col 3 to line 12, col 83 of module Partial>
+p = [ data |-> TRUE,
+  header |-> "partial",
+  f2 |-> "P",
+  crash |-> FALSE,
+  refresh |-> "idle",
+  undo |-> FALSE,
+  removed |-> FALSE ]
+
+State 3: <Rollback line 23, col 3 to line 24, col 34 of module Partial>
+p = [ data |-> TRUE,
+  header |-> "partial",
+  f2 |-> "P",
+  crash |-> FALSE,
+  refresh |-> "idle",
+  undo |-> TRUE,
+  removed |-> FALSE ]
+
+9 states generated, 9 distinct states found, 3 states left on queue.
+The depth of the complete state graph search is 4.
+Finished in 00s

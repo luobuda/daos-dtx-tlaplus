@@ -1,0 +1,65 @@
+TLC2 Version 2026.12.16.022133 (rev: 7c00e6c)
+Parsing file <REPO>/EqualEpoch.tla
+Parsing file <TMP>/run/Naturals.tla (jar:file:<TLA2TOOLS_JAR>!/tla2sany/StandardModules/Naturals.tla)
+Parsing file <TMP>/run/Sequences.tla (jar:file:<TLA2TOOLS_JAR>!/tla2sany/StandardModules/Sequences.tla)
+Semantic processing of module Naturals
+Semantic processing of module Sequences
+Semantic processing of module EqualEpoch
+Linting of module EqualEpoch
+Starting...
+Computing initial states...
+Finished computing initial states: 1 distinct state generated.
+Error: Invariant SerializableIfCommitted is violated.
+Error: The behavior up to this point is:
+State 1: <Initial predicate>
+v = [ positive |-> {"S", "X", "D", "Y"},
+  neg |-> <<"empty", "empty">>,
+  order |-> <<>>,
+  accepted |-> {},
+  rejected |-> {} ]
+
+State 2: <Evict("S") line 15, col 2 to line 19, col 82 of module EqualEpoch>
+v = [ positive |-> {"X", "D", "Y"},
+  neg |-> <<"B", "empty">>,
+  order |-> <<"S">>,
+  accepted |-> {},
+  rejected |-> {} ]
+
+State 3: <Evict("X") line 15, col 2 to line 19, col 82 of module EqualEpoch>
+v = [ positive |-> {"D", "Y"},
+  neg |-> <<"B", "empty">>,
+  order |-> <<"S", "X">>,
+  accepted |-> {},
+  rejected |-> {} ]
+
+State 4: <Evict("D") line 15, col 2 to line 19, col 82 of module EqualEpoch>
+v = [ positive |-> {"Y"},
+  neg |-> <<"B", "A">>,
+  order |-> <<"S", "X", "D">>,
+  accepted |-> {},
+  rejected |-> {} ]
+
+State 5: <Evict("Y") line 15, col 2 to line 19, col 82 of module EqualEpoch>
+v = [ positive |-> {},
+  neg |-> <<"B", "A">>,
+  order |-> <<"S", "X", "D", "Y">>,
+  accepted |-> {},
+  rejected |-> {} ]
+
+State 6: <Write("A") line 21, col 2 to line 27, col 69 of module EqualEpoch>
+v = [ positive |-> {},
+  neg |-> <<"B", "A">>,
+  order |-> <<"S", "X", "D", "Y">>,
+  accepted |-> {"A"},
+  rejected |-> {} ]
+
+State 7: <Write("B") line 21, col 2 to line 27, col 69 of module EqualEpoch>
+v = [ positive |-> {},
+  neg |-> <<"B", "A">>,
+  order |-> <<"S", "X", "D", "Y">>,
+  accepted |-> {"A", "B"},
+  rejected |-> {} ]
+
+106 states generated, 104 distinct states found, 38 states left on queue.
+The depth of the complete state graph search is 7.
+Finished in 00s

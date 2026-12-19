@@ -1,0 +1,59 @@
+Error: Invariant CosAgrees is violated.
+Error: The behavior up to this point is:
+State 1: <Initial predicate>
+w = [ pc |-> "wal",
+  abort |-> FALSE,
+  disk |-> FALSE,
+  cos |-> FALSE,
+  prepared |-> FALSE,
+  attached |-> TRUE,
+  freed |-> FALSE ]
+
+State 2: <Interrupt line 8, col 14 to line 9, col 46 of module Wal>
+w = [ pc |-> "wal",
+  abort |-> TRUE,
+  disk |-> FALSE,
+  cos |-> FALSE,
+  prepared |-> FALSE,
+  attached |-> TRUE,
+  freed |-> FALSE ]
+
+State 3: <WalReturn line 10, col 14 to line 11, col 80 of module Wal>
+w = [ pc |-> "resume",
+  abort |-> TRUE,
+  disk |-> TRUE,
+  cos |-> FALSE,
+  prepared |-> FALSE,
+  attached |-> TRUE,
+  freed |-> FALSE ]
+
+State 4: <Sponsor line 13, col 3 to line 15, col 91 of module Wal>
+w = [ pc |-> "release",
+  abort |-> TRUE,
+  disk |-> TRUE,
+  cos |-> FALSE,
+  prepared |-> TRUE,
+  attached |-> TRUE,
+  freed |-> FALSE ]
+
+State 5: <ForceRelease line 17, col 3 to line 20, col 52 of module Wal>
+w = [ pc |-> "post",
+  abort |-> TRUE,
+  disk |-> TRUE,
+  cos |-> FALSE,
+  prepared |-> TRUE,
+  attached |-> FALSE,
+  freed |-> TRUE ]
+
+State 6: <Post line 22, col 3 to line 23, col 87 of module Wal>
+w = [ pc |-> "done",
+  abort |-> TRUE,
+  disk |-> TRUE,
+  cos |-> FALSE,
+  prepared |-> TRUE,
+  attached |-> FALSE,
+  freed |-> TRUE ]
+
+18 states generated, 15 distinct states found, 0 states left on queue.
+The depth of the complete state graph search is 6.
+Finished in 00s

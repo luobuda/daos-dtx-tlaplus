@@ -1,0 +1,131 @@
+TLC2 Version 2026.12.16.022133 (rev: 7c00e6c)
+Parsing file <REPO>/MVCC.tla
+Parsing file <TMP>/run/Naturals.tla (jar:file:<TLA2TOOLS_JAR>!/tla2sany/StandardModules/Naturals.tla)
+Parsing file <TMP>/run/Sequences.tla (jar:file:<TLA2TOOLS_JAR>!/tla2sany/StandardModules/Sequences.tla)
+Parsing file <REPO>/ILogTable.tla
+Semantic processing of module Naturals
+Semantic processing of module Sequences
+Semantic processing of module ILogTable
+Semantic processing of module MVCC
+Linting of module ILogTable
+Linting of module MVCC
+Starting...
+Computing initial states...
+Finished computing initial states: 1 distinct state generated.
+Error: Invariant NoBaz is violated.
+Error: The behavior up to this point is:
+State 1: <Initial predicate>
+x = [ phase |-> "run",
+  hist |-> <<>>,
+  d |-> [p |-> 0, u |-> 0],
+  a |-> [p |-> 0, u |-> 0],
+  refD |-> TRUE,
+  refA |-> TRUE,
+  refVal |-> "foo",
+  val |-> <<0, "foo">>,
+  published |-> "foo",
+  read |-> "-",
+  rc |-> "-",
+  want |-> "-" ]
+
+State 2: <Issue line 28, col 2 to line 46, col 61 of module MVCC>
+x = [ phase |-> "run",
+  hist |-> <<"punchA">>,
+  d |-> [p |-> 0, u |-> 0],
+  a |-> [p |-> 1, u |-> 0],
+  refD |-> TRUE,
+  refA |-> FALSE,
+  refVal |-> "none",
+  val |-> <<0, "foo">>,
+  published |-> "foo",
+  read |-> "-",
+  rc |-> "OK",
+  want |-> "OK" ]
+
+State 3: <Issue line 28, col 2 to line 46, col 61 of module MVCC>
+x = [ phase |-> "run",
+  hist |-> <<"punchA", "put">>,
+  d |-> [p |-> 0, u |-> 0],
+  a |-> [p |-> 1, u |-> 2],
+  refD |-> TRUE,
+  refA |-> TRUE,
+  refVal |-> "bar",
+  val |-> <<2, "bar">>,
+  published |-> "foo",
+  read |-> "-",
+  rc |-> "OK",
+  want |-> "OK" ]
+
+State 4: <Issue line 28, col 2 to line 46, col 61 of module MVCC>
+x = [ phase |-> "run",
+  hist |-> <<"punchA", "put", "update">>,
+  d |-> [p |-> 0, u |-> 0],
+  a |-> [p |-> 1, u |-> 2],
+  refD |-> TRUE,
+  refA |-> TRUE,
+  refVal |-> "baz",
+  val |-> <<3, "baz">>,
+  published |-> "foo",
+  read |-> "-",
+  rc |-> "OK",
+  want |-> "OK" ]
+
+State 5: <Prepare line 51, col 12 to line 52, col 43 of module MVCC>
+x = [ phase |-> "P",
+  hist |-> <<"punchA", "put", "update">>,
+  d |-> [p |-> 0, u |-> 0],
+  a |-> [p |-> 1, u |-> 2],
+  refD |-> TRUE,
+  refA |-> TRUE,
+  refVal |-> "baz",
+  val |-> <<3, "baz">>,
+  published |-> "foo",
+  read |-> "-",
+  rc |-> "OK",
+  want |-> "OK" ]
+
+State 6: <Mark line 55, col 9 to line 56, col 61 of module MVCC>
+x = [ phase |-> "M",
+  hist |-> <<"punchA", "put", "update">>,
+  d |-> [p |-> 0, u |-> 0],
+  a |-> [p |-> 1, u |-> 2],
+  refD |-> TRUE,
+  refA |-> TRUE,
+  refVal |-> "baz",
+  val |-> <<3, "baz">>,
+  published |-> "baz",
+  read |-> "-",
+  rc |-> "OK",
+  want |-> "OK" ]
+
+State 7: <Commit line 60, col 11 to line 60, col 59 of module MVCC>
+x = [ phase |-> "C",
+  hist |-> <<"punchA", "put", "update">>,
+  d |-> [p |-> 0, u |-> 0],
+  a |-> [p |-> 1, u |-> 2],
+  refD |-> TRUE,
+  refA |-> TRUE,
+  refVal |-> "baz",
+  val |-> <<3, "baz">>,
+  published |-> "baz",
+  read |-> "-",
+  rc |-> "OK",
+  want |-> "OK" ]
+
+State 8: <Read line 61, col 9 to line 64, col 61 of module MVCC>
+x = [ phase |-> "C",
+  hist |-> <<"punchA", "put", "update">>,
+  d |-> [p |-> 0, u |-> 0],
+  a |-> [p |-> 1, u |-> 2],
+  refD |-> TRUE,
+  refA |-> TRUE,
+  refVal |-> "baz",
+  val |-> <<3, "baz">>,
+  published |-> "baz",
+  read |-> "baz",
+  rc |-> "OK",
+  want |-> "OK" ]
+
+49 states generated, 26 distinct states found, 0 states left on queue.
+The depth of the complete state graph search is 8.
+Finished in 00s

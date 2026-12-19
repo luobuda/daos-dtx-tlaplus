@@ -1,0 +1,18 @@
+# Local dependencies and generated TLC state
+*.jar
+*.class
+states/
+*_TTrace_*
+*_TETrace_*
+__pycache__/
+*.py[cod]
+.venv/
+.DS_Store
+.idea/
+.vscode/
+
+# Regenerable DAOS source inventories
+/functions.tsv
+/sources.tsv
+/audit/tree.tsv
+/review/logs/

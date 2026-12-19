@@ -1,0 +1,45 @@
+Error: Invariant NoRepeat is violated.
+Error: The behavior up to this point is:
+State 1: <Initial predicate>
+o = [ pc |-> "io",
+  slot |-> "old",
+  tls |-> TRUE,
+  leader |-> FALSE,
+  child |-> TRUE,
+  freed |-> FALSE,
+  lost |-> FALSE,
+  second |-> FALSE ]
+
+State 2: <YieldIO line 9, col 3 to line 10, col 57 of module Owner>
+o = [ pc |-> "wait",
+  slot |-> "old",
+  tls |-> FALSE,
+  leader |-> FALSE,
+  child |-> TRUE,
+  freed |-> FALSE,
+  lost |-> FALSE,
+  second |-> FALSE ]
+
+State 3: <PeerCommit line 23, col 3 to line 24, col 41 of module Owner>
+o = [ pc |-> "wait",
+  slot |-> "committed",
+  tls |-> FALSE,
+  leader |-> FALSE,
+  child |-> TRUE,
+  freed |-> FALSE,
+  lost |-> FALSE,
+  second |-> FALSE ]
+
+State 4: <Resume line 26, col 3 to line 29, col 63 of module Owner>
+o = [ pc |-> "return",
+  slot |-> "committed",
+  tls |-> FALSE,
+  leader |-> FALSE,
+  child |-> TRUE,
+  freed |-> FALSE,
+  lost |-> FALSE,
+  second |-> TRUE ]
+
+31 states generated, 24 distinct states found, 11 states left on queue.
+The depth of the complete state graph search is 5.
+Finished in 00s

@@ -1,0 +1,41 @@
+TLC logs and generated configs: <TMP>/run
+Cluster PASS
+185869 states generated, 47300 distinct states found, 0 states left on queue.
+The depth of the complete state graph search is 29.
+Local PASS
+1244 states generated, 628 distinct states found, 0 states left on queue.
+The depth of the complete state graph search is 23.
+Recovery PASS
+229689 states generated, 61530 distinct states found, 0 states left on queue.
+The depth of the complete state graph search is 29.
+earlyAck expected trace (4 states)
+noFence expected trace (11 states)
+skipRecheck expected trace (13 states)
+blindRefresh expected trace (14 states)
+noUncertain expected trace (16 states)
+unchangedMbs expected trace (11 states)
+noEpoch expected trace (6 states)
+abortReady expected trace (8 states)
+noValidation expected trace (3 states)
+commitDuringAbort expected trace (8 states)
+earlyVisible expected trace (2 states)
+NoOOM expected trace (11 states)
+NoOldRefresh expected trace (12 states)
+NoLostReply expected trace (11 states)
+NoOrphan expected trace (16 states)
+NoLatePrepare expected trace (3 states)
+NoLateRPC expected trace (5 states)
+NoCorrupt expected trace (8 states)
+NoPartialRefresh expected trace (14 states)
+NoStaleAbort expected trace (9 states)
+NoLateResend expected trace (12 states)
+NoLostAckLeader expected trace (14 states)
+NoRefreshAbort expected trace (6 states)
+pre19696 expected trace (7 states)
+pinRace expected trace (8 states)
+NoDurableWindow expected trace (6 states)
+NoDeferred expected trace (7 states)
+NoPinRetry expected trace (9 states)
+NoReusedEntry expected trace (7 states)
+NoReindex expected trace (9 states)
+noRescan expected temporal counterexample

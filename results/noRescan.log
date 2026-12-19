@@ -1,0 +1,302 @@
+TLC2 Version 2026.12.16.022133 (rev: 7c00e6c)
+Parsing file <REPO>/Recovery.tla
+Parsing file <REPO>/Cluster.tla
+Parsing file <REPO>/CheckRules.tla
+Parsing file <TMP>/run/Integers.tla (jar:file:<TLA2TOOLS_JAR>!/tla2sany/StandardModules/Integers.tla)
+Parsing file <TMP>/run/Naturals.tla (jar:file:<TLA2TOOLS_JAR>!/tla2sany/StandardModules/Naturals.tla)
+Semantic processing of module Naturals
+Semantic processing of module Integers
+Semantic processing of module CheckRules
+Semantic processing of module Cluster
+Semantic processing of module Recovery
+Linting of module CheckRules
+Linting of module Cluster
+Linting of module Recovery
+Starting...
+Implied-temporal checking--satisfiability problem has 2 branches.
+Computing initial states...
+Finished computing initial states: 1 distinct state generated.
+Progress(29): 229,686 states generated, 61,530 distinct states found, 0 states left on queue.
+Checking 2 branches of temporal properties for the complete state space with 123060 total distinct states
+Error: Temporal property RecoveryDone was violated.
+
+Error: The following behavior constitutes a counter-example:
+
+State 1: <Initial predicate>
+/\ cut = "open"
+/\ s = [ ack |-> FALSE,
+  st |-> <<"N", "N", "N">>,
+  rs |-> "idle",
+  down |-> {},
+  owner |-> "run",
+  replies |-> {},
+  old |-> {},
+  fence |-> {},
+  ref |-> "idle",
+  reqVer |-> 0,
+  orphan |-> FALSE,
+  updated |-> {},
+  seen |-> {},
+  lostM |-> FALSE ]
+
+State 2: <Step line 12, col 10 to line 12, col 46 of module Recovery>
+/\ cut = "open"
+/\ s = [ ack |-> FALSE,
+  st |-> <<"N", "W", "N">>,
+  rs |-> "idle",
+  down |-> {},
+  owner |-> "run",
+  replies |-> {},
+  old |-> {},
+  fence |-> {},
+  ref |-> "idle",
+  reqVer |-> 0,
+  orphan |-> FALSE,
+  updated |-> {},
+  seen |-> {},
+  lostM |-> FALSE ]
+
+State 3: <Step line 12, col 10 to line 12, col 46 of module Recovery>
+/\ cut = "open"
+/\ s = [ ack |-> FALSE,
+  st |-> <<"N", "P", "N">>,
+  rs |-> "idle",
+  down |-> {},
+  owner |-> "run",
+  replies |-> {},
+  old |-> {},
+  fence |-> {},
+  ref |-> "idle",
+  reqVer |-> 0,
+  orphan |-> FALSE,
+  updated |-> {},
+  seen |-> {},
+  lostM |-> FALSE ]
+
+State 4: <Step line 12, col 10 to line 12, col 46 of module Recovery>
+/\ cut = "open"
+/\ s = [ ack |-> FALSE,
+  st |-> <<"W", "P", "N">>,
+  rs |-> "idle",
+  down |-> {},
+  owner |-> "run",
+  replies |-> {},
+  old |-> {},
+  fence |-> {},
+  ref |-> "idle",
+  reqVer |-> 0,
+  orphan |-> FALSE,
+  updated |-> {},
+  seen |-> {},
+  lostM |-> FALSE ]
+
+State 5: <Step line 12, col 10 to line 12, col 46 of module Recovery>
+/\ cut = "open"
+/\ s = [ ack |-> FALSE,
+  st |-> <<"W", "P", "W">>,
+  rs |-> "idle",
+  down |-> {},
+  owner |-> "run",
+  replies |-> {},
+  old |-> {},
+  fence |-> {},
+  ref |-> "idle",
+  reqVer |-> 0,
+  orphan |-> FALSE,
+  updated |-> {},
+  seen |-> {},
+  lostM |-> FALSE ]
+
+State 6: <Step line 12, col 10 to line 12, col 46 of module Recovery>
+/\ cut = "open"
+/\ s = [ ack |-> FALSE,
+  st |-> <<"P", "P", "W">>,
+  rs |-> "idle",
+  down |-> {},
+  owner |-> "run",
+  replies |-> {},
+  old |-> {},
+  fence |-> {},
+  ref |-> "idle",
+  reqVer |-> 0,
+  orphan |-> FALSE,
+  updated |-> {},
+  seen |-> {},
+  lostM |-> FALSE ]
+
+State 7: <Step line 12, col 10 to line 12, col 46 of module Recovery>
+/\ cut = "open"
+/\ s = [ ack |-> FALSE,
+  st |-> <<"P", "P", "P">>,
+  rs |-> "idle",
+  down |-> {},
+  owner |-> "run",
+  replies |-> {},
+  old |-> {},
+  fence |-> {},
+  ref |-> "idle",
+  reqVer |-> 0,
+  orphan |-> FALSE,
+  updated |-> {},
+  seen |-> {},
+  lostM |-> FALSE ]
+
+State 8: <Step line 12, col 10 to line 12, col 46 of module Recovery>
+/\ cut = "open"
+/\ s = [ ack |-> FALSE,
+  st |-> <<"P", "P", "P">>,
+  rs |-> "idle",
+  down |-> {},
+  owner |-> "run",
+  replies |-> {},
+  old |-> {},
+  fence |-> {},
+  ref |-> "rpc",
+  reqVer |-> 1,
+  orphan |-> FALSE,
+  updated |-> {},
+  seen |-> {},
+  lostM |-> FALSE ]
+
+State 9: <Step line 12, col 10 to line 12, col 46 of module Recovery>
+/\ cut = "open"
+/\ s = [ ack |-> FALSE,
+  st |-> <<"P", "P", "P">>,
+  rs |-> "idle",
+  down |-> {},
+  owner |-> "run",
+  replies |-> {3},
+  old |-> {},
+  fence |-> {},
+  ref |-> "rpc",
+  reqVer |-> 1,
+  orphan |-> FALSE,
+  updated |-> {},
+  seen |-> {},
+  lostM |-> FALSE ]
+
+State 10: <Step line 12, col 10 to line 12, col 46 of module Recovery>
+/\ cut = "open"
+/\ s = [ ack |-> FALSE,
+  st |-> <<"P", "P", "P">>,
+  rs |-> "idle",
+  down |-> {},
+  owner |-> "run",
+  replies |-> {2, 3},
+  old |-> {},
+  fence |-> {},
+  ref |-> "rpc",
+  reqVer |-> 1,
+  orphan |-> FALSE,
+  updated |-> {},
+  seen |-> {},
+  lostM |-> FALSE ]
+
+State 11: <Step line 12, col 10 to line 12, col 46 of module Recovery>
+/\ cut = "open"
+/\ s = [ ack |-> FALSE,
+  st |-> <<"P", "P", "P">>,
+  rs |-> "idle",
+  down |-> {},
+  owner |-> "reply",
+  replies |-> {},
+  old |-> {},
+  fence |-> {},
+  ref |-> "rpc",
+  reqVer |-> 1,
+  orphan |-> FALSE,
+  updated |-> {},
+  seen |-> {},
+  lostM |-> FALSE ]
+
+State 12: <Step line 12, col 10 to line 12, col 46 of module Recovery>
+/\ cut = "open"
+/\ s = [ ack |-> TRUE,
+  st |-> <<"P", "P", "P">>,
+  rs |-> "idle",
+  down |-> {},
+  owner |-> "ok",
+  replies |-> {},
+  old |-> {},
+  fence |-> {},
+  ref |-> "rpc",
+  reqVer |-> 1,
+  orphan |-> FALSE,
+  updated |-> {},
+  seen |-> {},
+  lostM |-> FALSE ]
+
+State 13: <Choose line 8, col 3 to line 10, col 46 of module Recovery>
+/\ cut = "commit"
+/\ s = [ ack |-> TRUE,
+  st |-> <<"P", "P", "P">>,
+  rs |-> "idle",
+  down |-> {},
+  owner |-> "ok",
+  replies |-> {},
+  old |-> {},
+  fence |-> {},
+  ref |-> "rpc",
+  reqVer |-> 1,
+  orphan |-> FALSE,
+  updated |-> {},
+  seen |-> {},
+  lostM |-> FALSE ]
+
+State 14: <Step line 13, col 13 to line 13, col 51 of module Recovery>
+/\ cut = "commit"
+/\ s = [ ack |-> TRUE,
+  st |-> <<"P", "P", "P">>,
+  rs |-> "idle",
+  down |-> {},
+  owner |-> "ok",
+  replies |-> {},
+  old |-> {},
+  fence |-> {},
+  ref |-> "wait",
+  reqVer |-> 1,
+  orphan |-> FALSE,
+  updated |-> {},
+  seen |-> {},
+  lostM |-> FALSE ]
+
+State 15: <Step line 13, col 13 to line 13, col 51 of module Recovery>
+/\ cut = "commit"
+/\ s = [ ack |-> TRUE,
+  st |-> <<"P", "P", "P">>,
+  rs |-> "idle",
+  down |-> {},
+  owner |-> "ok",
+  replies |-> {},
+  old |-> {},
+  fence |-> {},
+  ref |-> "idle",
+  reqVer |-> 0,
+  orphan |-> FALSE,
+  updated |-> {},
+  seen |-> {},
+  lostM |-> FALSE ]
+
+State 16: <Step line 13, col 13 to line 13, col 51 of module Recovery>
+/\ cut = "commit"
+/\ s = [ ack |-> TRUE,
+  st |-> <<"P", "P", "P">>,
+  rs |-> "idle",
+  down |-> {},
+  owner |-> "ok",
+  replies |-> {},
+  old |-> {},
+  fence |-> {},
+  ref |-> "rpc",
+  reqVer |-> 1,
+  orphan |-> FALSE,
+  updated |-> {},
+  seen |-> {},
+  lostM |-> FALSE ]
+
+Back to state 14: <Step line 13, col 13 to line 13, col 51 of module Recovery>
+
+Finished checking temporal properties in 00s
+229686 states generated, 61530 distinct states found, 0 states left on queue.
+The depth of the complete state graph search is 29.
+Finished in 02s

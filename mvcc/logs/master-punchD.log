@@ -1,0 +1,75 @@
+TLC2 Version 2026.12.16.022133 (rev: 7c00e6c)
+Parsing file <REPO>/MVCC.tla
+Parsing file <TMP>/run/Naturals.tla (jar:file:<TLA2TOOLS_JAR>!/tla2sany/StandardModules/Naturals.tla)
+Parsing file <TMP>/run/Sequences.tla (jar:file:<TLA2TOOLS_JAR>!/tla2sany/StandardModules/Sequences.tla)
+Parsing file <REPO>/ILogTable.tla
+Semantic processing of module Naturals
+Semantic processing of module Sequences
+Semantic processing of module ILogTable
+Semantic processing of module MVCC
+Linting of module ILogTable
+Linting of module MVCC
+Starting...
+Computing initial states...
+Finished computing initial states: 1 distinct state generated.
+Error: Invariant Conditional is violated.
+Error: The behavior up to this point is:
+State 1: <Initial predicate>
+x = [ phase |-> "run",
+  hist |-> <<>>,
+  d |-> [p |-> 0, u |-> 0],
+  a |-> [p |-> 0, u |-> 0],
+  refD |-> TRUE,
+  refA |-> TRUE,
+  refVal |-> "foo",
+  val |-> <<0, "foo">>,
+  published |-> "foo",
+  read |-> "-",
+  rc |-> "-",
+  want |-> "-" ]
+
+State 2: <Issue line 28, col 2 to line 46, col 61 of module MVCC>
+x = [ phase |-> "run",
+  hist |-> <<"punchD">>,
+  d |-> [p |-> 1, u |-> 0],
+  a |-> [p |-> 0, u |-> 0],
+  refD |-> FALSE,
+  refA |-> FALSE,
+  refVal |-> "none",
+  val |-> <<0, "foo">>,
+  published |-> "foo",
+  read |-> "-",
+  rc |-> "OK",
+  want |-> "OK" ]
+
+State 3: <Issue line 28, col 2 to line 46, col 61 of module MVCC>
+x = [ phase |-> "run",
+  hist |-> <<"punchD", "put">>,
+  d |-> [p |-> 1, u |-> 2],
+  a |-> [p |-> 0, u |-> 2],
+  refD |-> TRUE,
+  refA |-> TRUE,
+  refVal |-> "bar",
+  val |-> <<2, "bar">>,
+  published |-> "foo",
+  read |-> "-",
+  rc |-> "OK",
+  want |-> "OK" ]
+
+State 4: <Issue line 28, col 2 to line 46, col 61 of module MVCC>
+x = [ phase |-> "failed",
+  hist |-> <<"punchD", "put", "update">>,
+  d |-> [p |-> 1, u |-> 2],
+  a |-> [p |-> 0, u |-> 2],
+  refD |-> TRUE,
+  refA |-> TRUE,
+  refVal |-> "bar",
+  val |-> <<2, "bar">>,
+  published |-> "foo",
+  read |-> "-",
+  rc |-> "NONEXIST",
+  want |-> "OK" ]
+
+10 states generated, 8 distinct states found, 0 states left on queue.
+The depth of the complete state graph search is 4.
+Finished in 00s

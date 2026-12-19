@@ -1,0 +1,32 @@
+Error: Invariant QueueSafe is violated.
+Error: The behavior up to this point is:
+State 1: <Initial predicate>
+m = [ disk |-> {1, 2},
+  index |-> {},
+  count |-> 0,
+  closing |-> FALSE,
+  listed |-> 1,
+  worker |-> FALSE,
+  ref |-> FALSE ]
+
+State 2: <Close line 23, col 3 to line 23, col 65 of module Maintenance>
+m = [ disk |-> {1, 2},
+  index |-> {},
+  count |-> 0,
+  closing |-> TRUE,
+  listed |-> 0,
+  worker |-> FALSE,
+  ref |-> FALSE ]
+
+State 3: <FlushFailed line 25, col 3 to line 26, col 33 of module Maintenance>
+m = [ disk |-> {1, 2},
+  index |-> {},
+  count |-> 0,
+  closing |-> TRUE,
+  listed |-> 1,
+  worker |-> FALSE,
+  ref |-> FALSE ]
+
+80 states generated, 40 distinct states found, 25 states left on queue.
+The depth of the complete state graph search is 4.
+Finished in 00s
